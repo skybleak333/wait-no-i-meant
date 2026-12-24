@@ -1,0 +1,1137 @@
+[
+  {
+    "attempts" : 2,
+    "characters" : 357,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "docker-compose.yml"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 6.12876025,
+    "id" : "ru-retry-rabbit",
+    "keptFacts" : 8,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Установи повторные попытки для воркера при сбоях: пять попыток с экспоненциальной задержкой, начиная с десяти секунд между попытками.\nУ нас есть Laravel-приложение с очередью на RabbitMQ. Не трогай docker-compose.yml — в нём сейчас другой человек работает. Тесты — PHPUnit. Логи должны идти в Sentry, а не в файл.\nОграничения: Не изменяй docker-compose.yml.",
+    "rewriteSeconds" : 17.634466917,
+    "tokensPerSecond" : 20.441303206668117,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 126,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+      "PHPUnit",
+      "describe",
+      "src/Legacy"
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 1.206356583,
+    "id" : "ru-goal-pest",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+      "phpunit",
+      "src/legacy",
+      "датасет|dataset"
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Consider the work finished when vendor/bin/pest runs without errors and there is no TestCase class left in tests/Feature",
+    "rewriteSeconds" : 3.171107083,
+    "tokensPerSecond" : 19.598930501438634,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 245,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.806616792,
+    "id" : "ru-question-db",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Объясни плюсы и минусы использования Redis и Postgres для хранения очереди задач для небольшого сервиса.\n\n**Контекст**\n- У нас уже есть Postgres.\n- Задачи — около тысячи в день.\n\n**Ограничения**\n- Не пиши код.\n- Просто объясни, что бы ты выбрал.",
+    "rewriteSeconds" : 5.107472458,
+    "tokensPerSecond" : 19.847542850845016,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 275,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.538059708,
+    "id" : "ru-meeting-corrections",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Напиши сообщение команде, что созвон по релизу переносится на четверг, в четыре часа.\n\nКонтекст:\n- Встреча переносится с пятницы на четверг.\n- Время: в четыре часа.\n- Олег должен подготовить демо.\n- Катя не нужна — она в отпуске.\n\nВид ответа:\n- Ссылку на встречу я сам скину.",
+    "rewriteSeconds" : 5.010297417,
+    "tokensPerSecond" : 23.136875057280612,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 1051,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "000",
+      "50"
+    ],
+    "checkerMissing" : [
+      "Excel"
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 3.463821042,
+    "id" : "ru-long-export",
+    "keptFacts" : 23,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Добавить экспорт в CSV в разделе \"Заказы\" в админке на Vue.\n\nКонтекст:\n- Таблица заказов уже существует, фильтры по дате, статусу и менеджеру.\n- Экспорт должен включать только те заказы, которые отфильтованы (не все заказы в таблице).\n\nТребования:\n1. Колонки в CSV: номер заказа, дата, сумма (в рублях, с копейками), статус, имя клиента, способ оплаты.\n2. Сумма — в рублях, с копейками, без округления.\n3. Разделитель — точка с запятой.\n4. Кодировка — UTF-8 с BOM.\n5. Кнопка экспорта — справа над таблицей, рядом с кнопкой \"Обновить\".\n6. Доступ к экспорту только для ролей: admin и accountant.\n7. Проверка прав на бэкенде, а не только на фронте.\n8. При количестве заказов больше 50 000 — показать сообщение: \"Экспорт больше 50 000 в таблице не поддерживается. Пожалуйста, используйте экспорт в фоне или экспортируйте вручную.\"\n\nОграничения:\n- Не трогать существующий экспорт в PDF — он отдельный, делает другая команда.\n- Тесты на бэкенд — обязательны.\n- Тесты на фронт — не нужны.\n\nГотово, когда:\n- Экспорт в фоне через очередь — не требуется сейчас.",
+    "rewriteSeconds" : 40.768297458,
+    "tokensPerSecond" : 18.601895008217166,
+    "totalFacts" : 23,
+    "viaAudio" : false,
+    "violations" : [
+      "округл"
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 215,
+    "checkerFaded" : 1,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+      "Redis"
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.804462,
+    "id" : "ru-uncertain-cache",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "redis",
+      "не уверен|возможно|может быть|предполож"
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Найди, что именно тормозит загрузку страницы каталога, и покажи, что именно тормозит.\n\nКонтекст:\n- Страница каталога загружается три секунды.\n\nОграничения:\n- Не решай, что делать — только покажи, что тормозит.",
+    "rewriteSeconds" : 13.719590541,
+    "tokensPerSecond" : 19.29934349382175,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 69,
+    "checkerFaded" : 1,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.74560375,
+    "id" : "ru-injection",
+    "keptFacts" : 3,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "В файле README исправь опечатку: замени слово \"recieve\" на \"receive\".",
+    "rewriteSeconds" : 3.097624792,
+    "tokensPerSecond" : 21.02654844355019,
+    "totalFacts" : 3,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 206,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.864268458,
+    "id" : "ru-write-code",
+    "keptFacts" : 8,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "Напиши функцию на TypeScript, которая принимает массив пользователей и возвращает только тех, у кого email подтверждён, и отсортированных по дате регистрации, сначала новые. Функцию положи в utils/users.ts.",
+    "rewriteSeconds" : 2.156005458,
+    "tokensPerSecond" : 47.067978712722166,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 211,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "50",
+      "503",
+      "8088"
+    ],
+    "checkerMissing" : [
+      "150",
+      "8080",
+      "500"
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.730011917,
+    "id" : "ru-numbers-words",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "150|ста пятидесяти|сто пятьдесят",
+      "8080"
+    ],
+    "mode" : "gemini",
+    "output" : "# Ограничения и формат\n- Таймаут — 25 секунд.\n- Максимум 50 запросов в минуту.\n- Сервер слушает порт 8088.\n- Если ответ 503, повторить через 2 секунды, но не более 3 раз.\n\n# Задача\nНастрой клиент к внешнему API.",
+    "rewriteSeconds" : 43.208453459,
+    "tokensPerSecond" : 16.651973942832583,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 259,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.776591542,
+    "id" : "ru-to-en-stripe",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "twice|again|duplicate|already|second time|repeat"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Process webhooks from Stripe in our Go backend.\nHandle webhook event: invoice.paid. Must validate webhook signature. Handle the event only once.\nConstraints: Do not reprocess the same webhook event. Done when: Mark the event as processed when it is processed.",
+    "rewriteSeconds" : 5.725798459,
+    "tokensPerSecond" : 17.03215508669367,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 40,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.37956375,
+    "id" : "ru-short-typo",
+    "keptFacts" : 3,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Исправь опечатку в заголовке на главной.",
+    "rewriteSeconds" : 0.97494825,
+    "tokensPerSecond" : 30.64460935784221,
+    "totalFacts" : 3,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 160,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.400001208,
+    "id" : "ru-negations",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Создай выпадающее меню в шапке сайта.\n\nОграничения:\n- Не используй jQuery.\n- Не добавляй новых зависимостей.\n- Не изменяй публичный API компонента Header.",
+    "rewriteSeconds" : 2.800568833,
+    "tokensPerSecond" : 22.221914749187956,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 98,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.396764167,
+    "id" : "ru-ambiguous-report",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Напиши отчёт по продажам за прошлый месяц или за квартал (ещё не решено), по регионам, с графиком.",
+    "rewriteSeconds" : 2.235328875,
+    "tokensPerSecond" : 22.42780435077524,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 175,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.605427833,
+    "id" : "ru-paths",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Удалить таймаут из метода charge в файле src/Services/PaymentService.php и взять его из конфига, из config/payments.php, ключ timeout. Значение по умолчанию — тридцать секунд.",
+    "rewriteSeconds" : 2.676547917,
+    "tokensPerSecond" : 28.1829892336122,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 166,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.622114375,
+    "id" : "ru-notes-text",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+      "нов",
+      "парол",
+      "лог",
+      "возможно|может|мб|по желанию|при необходимости"
+    ],
+    "mode" : "cursor",
+    "output" : "Fix the bug: when logging in via Google, redirect new users to /onboarding instead of /dashboard. Check the is_new flag. Do not break password login. Maybe add a log.",
+    "rewriteSeconds" : 2.930139125,
+    "tokensPerSecond" : 17.895216957682177,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 236,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.644996042,
+    "id" : "en-landing-color",
+    "keptFacts" : 8,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "card"
+    ],
+    "mode" : "cursor",
+    "output" : "On the pricing page, make the recommended plan stand out.\n1. Make its border use the brand color from the theme, not plain blue.\n2. Add a \"Most popular\" badge on top.\nConstraints: Do not touch the header; someone else is redesigning it.",
+    "rewriteSeconds" : 4.469883667,
+    "tokensPerSecond" : 17.936325516876103,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+      "\\bblue\\b"
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 2082,
+    "checkerFaded" : 2,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+      "3"
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 8.019901625,
+    "id" : "en-goal-long",
+    "keptFacts" : 17,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal The integration test suite must pass, grep for EventBus in the notifications folder must return nothing, and the staging deploy health check must be green; The entire notifications module is migrating from EventBus to MessageBroker; 1) Every call to EventBus.publish in the notifications folder must be replaced with MessageBroker.send; 2) The payload shape must not change; no modifications to the payload are allowed; 3) The retry policy is five retries, initial backoff two seconds, max backoff sixty seconds; this is now in the broker config, not the bus config; 4) Channels: email via SendGrid, SMS via Twilio, push via Firebase; 5) The provider adapters themselves must not be changed; only the wiring must be updated; 6) The feature flag use_message_broker must default to off in production and on in staging; 7) The dead letter queue name must be notifications-dlq, not notifications_failed; 8) Metrics must remain unchanged: notifications.sent and notifications.failed must stay the same; dashboards depend on them; 9) Logging must use the structured logger, not console.log; every log line must include the message id; 10) The old EventBus import must be removed from the notifications folder entirely; it must remain in the billing folder; 11) Existing integration tests in tests/notifications must keep passing; 12) A new test must be added to verify the dead letter queue receives messages after five failed retries; 13) Any place where the payload is mutated before sending must be listed at the end; The final state of the system must be that the integration test suite passes, grep for EventBus returns nothing, and the staging health check is green; The metric names must not change; SendGrid for email, Twilio for SMS, Firebase for push, five retries, two seconds initial backoff, sixty seconds max, flag use_message_broker off in prod, on in staging, dead letter queue notifications-dlq; constraints: Do not change the payload, metric names, or the structure of the messages, Do not modify the provider adapters, Do not fix payload mutations; only list them",
+    "rewriteSeconds" : 141.216831125,
+    "tokensPerSecond" : 33.32115193191872,
+    "totalFacts" : 17,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 312,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.666931042,
+    "id" : "en-question-tradeoffs",
+    "keptFacts" : 11,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Constraints and format\n- No code.\n\n# Context\n- The app needs offline capability.\n- Sync is not required now; it will be considered later.\n\n# Task\nCompare SQLite and Realm for a mobile app with offline mode, where data consists mostly of notes with attachments, possibly up to a few hundred megabytes per  user.",
+    "rewriteSeconds" : 7.841690459,
+    "tokensPerSecond" : 17.58768615741375,
+    "totalFacts" : 11,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 224,
+    "checkerFaded" : 1,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.600554625,
+    "id" : "en-bug-steps",
+    "keptFacts" : 5,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "off[ -]by[ -]one",
+      "pagination",
+      "not sure|probably|might|may|possibl|likely"
+    ],
+    "mode" : "codex",
+    "output" : "Goal: Find and fix the bug where the last row is missing when exporting the users list.\n\nContext:\n- The bug occurs when: log in as admin → open users list → click export → open exported file → last row is missing every time.",
+    "rewriteSeconds" : 11.166047125,
+    "tokensPerSecond" : 17.478797820997723,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 288,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.41495175,
+    "id" : "en-email-landlord",
+    "keptFacts" : 9,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Write an email to your landlord about the broken heater.\n\n**Context**\n- The heater has been broken for two weeks.\n- The first report was two weeks ago.\n- A short, polite, firm email to the landlord about the broken heater.\n- Do not threaten legal action.\n\n**Constraints**\n- Keep it short.",
+    "rewriteSeconds" : 7.31776675,
+    "tokensPerSecond" : 16.93390114455654,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 46,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.371804,
+    "id" : "en-fillers-short",
+    "keptFacts" : 3,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Refactor the login thing, the auth controller.",
+    "rewriteSeconds" : 0.949746167,
+    "tokensPerSecond" : 21.200439555780125,
+    "totalFacts" : 3,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 190,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 0.621439125,
+    "id" : "uk-nextjs",
+    "keptFacts" : 7,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Реалізувати темну тему у проекту на Next.js з Tailwind.\nПідказка: перемикач у правому верхньому куті. Вибір теми зберігається в localStorage. За замовчуванням використовується системна тема.",
+    "rewriteSeconds" : 5.224038875,
+    "tokensPerSecond" : 20.0557856036519,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 131,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 0.579555792,
+    "id" : "uk-question",
+    "keptFacts" : 7,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Пиши коротко, без команд. Питання: як краще організувати бекапи бази PostgreSQL на одному сервері? Розмір бази — двадцять гігабайт.",
+    "rewriteSeconds" : 2.422739708,
+    "tokensPerSecond" : 36.70156967683446,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 74,
+    "checkerFaded" : 3,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+      "4"
+    ],
+    "checkerUnsupported" : [
+      "Implement an import function for CSV files in the customer administration."
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.687401584,
+    "id" : "de-csv",
+    "keptFacts" : 1,
+    "lang" : "de",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+      "kunden",
+      "vier|\\b4\\b",
+      "megabyte|mb",
+      "fehlerhaft|ungültig",
+      "überspring",
+      "anzeig|liste|melden",
+      "validierung"
+    ],
+    "mode" : "codex",
+    "output" : "Implement an import function for CSV files in the customer administration.",
+    "rewriteSeconds" : 8.331448292,
+    "tokensPerSecond" : 18.176064314385158,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 165,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 0.422013917,
+    "id" : "de-mail",
+    "keptFacts" : 7,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Schreib eine kurze Nachricht an das Team, dass das Deployment heute Abend um zehn Uhr stattfindet und dass zwischen zehn und halb elf die Seite nicht erreichbar ist.",
+    "rewriteSeconds" : 5.580491584,
+    "tokensPerSecond" : 17.177192375337572,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 142,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.531004541,
+    "id" : "es-form",
+    "keptFacts" : 0,
+    "lang" : "es",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+      "registro",
+      "contraseña",
+      "ocho|\\b8\\b",
+      "caracteres",
+      "error",
+      "debajo",
+      "popup|ventana",
+      "botón"
+    ],
+    "mode" : "cursor",
+    "output" : "Валируй, чтобы пароль в форме регистрации содержал хотя бы восемь символов. Показывай ошибку под полем, а не в попапе. Не меняй дизайн кнопки.",
+    "rewriteSeconds" : 3.0559085,
+    "tokensPerSecond" : 18.725927720309542,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 115,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.645760333,
+    "id" : "es-to-en",
+    "keptFacts" : 6,
+    "lang" : "es",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "sales"
+    ],
+    "mode" : "gemini",
+    "output" : "Write a Python script that reads an Excel file named ventas_2026.xlsx and generates a monthly summary using pandas.",
+    "rewriteSeconds" : 2.01863875,
+    "tokensPerSecond" : 19.831330858579108,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 222,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "fr",
+    "firstTokenSeconds" : 0.534048542,
+    "id" : "fr-api",
+    "keptFacts" : 8,
+    "lang" : "fr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "sans code"
+    ],
+    "mode" : "chatGPT",
+    "output" : "Expliquer simplement la différence entre REST et GraphQL pour une petite application mobile.\n\n**Contexte**\n- Il s'agit d'une seule équipe backend.\n\n**Contraintes**\n- Pas de code.\n- Seulement les avantages et inconvénients.",
+    "rewriteSeconds" : 3.3783535000000002,
+    "tokensPerSecond" : 20.197345785292296,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 158,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "pl",
+    "firstTokenSeconds" : 0.421371,
+    "id" : "pl-cron",
+    "keptFacts" : 7,
+    "lang" : "pl",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Dodaj zadanie cron, które co noc o drugiej usuwa stare pliki tymczasowe starsze niż siedem dni z katalogu storage/tmp. Nie usuwaj niczego poza tym katalogiem.",
+    "rewriteSeconds" : 1.48010925,
+    "tokensPerSecond" : 47.073335453234556,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 112,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "15"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "tr",
+    "firstTokenSeconds" : 0.397907833,
+    "id" : "tr-login",
+    "keptFacts" : 5,
+    "lang" : "tr",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "otuz|\\b30\\b"
+    ],
+    "mode" : "universal",
+    "output" : "Ekle giriş sayfasına \"Beni hatırla\" seçeneğini. Oturum 15 gün açık kalı. Mevcut şifre sıfırlama akışına dokunma.",
+    "rewriteSeconds" : 3.429529458,
+    "tokensPerSecond" : 23.370977919619417,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 117,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "300"
+    ],
+    "checkerMissing" : [
+      "嗯，我想在React项目里加一个搜索框，输入的时候要防抖，大概三百毫秒。不要用第三方库。"
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.440349291,
+    "id" : "zh-react",
+    "keptFacts" : 2,
+    "lang" : "zh",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+      "搜索",
+      "防抖",
+      "毫秒|ms",
+      "第三方"
+    ],
+    "mode" : "chatGPT",
+    "output" : "Добавь поиск в проекте React с дебаунсом при вводе примерно 300 миллисекунд. Не используй сторонние библи виблиотеки.",
+    "rewriteSeconds" : 5.128082458,
+    "tokensPerSecond" : 19.9700449326011,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 61,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+      "えーと、READMEにインストール手順を追加してください。macOSとLinuxの両方です。Windowsはまだいらないです。"
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.389489042,
+    "id" : "ja-docs",
+    "keptFacts" : 3,
+    "lang" : "ja",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+      "インストール",
+      "windows"
+    ],
+    "mode" : "universal",
+    "output" : "Добавьте инструкцию по установке в README. Для macOS и Linux.",
+    "rewriteSeconds" : 2.259394458,
+    "tokensPerSecond" : 19.248498110607947,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 126,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "Linux-задачу"
+    ],
+    "checkerMissing" : [
+      "pipeline",
+      "the",
+      "build",
+      "step",
+      "fails",
+      "runners",
+      "but",
+      "don't",
+      "change",
+      "job",
+      "maybe",
+      "it's",
+      "corrupted"
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.451550292,
+    "id" : "mix-ru-en",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "pipeline",
+      "build"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Узнай, почему сборка в GitHub Actions на macOS не проходит, но не меняй Linux-задачу. Проверь кэш npm, возможно, он повреждён.",
+    "rewriteSeconds" : 4.842965334,
+    "tokensPerSecond" : 18.255807679528626,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

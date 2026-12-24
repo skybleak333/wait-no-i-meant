@@ -1,0 +1,398 @@
+[
+  {
+    "attempts" : 1,
+    "characters" : 484,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 10.073058583,
+    "id" : "f-ru-channel",
+    "keptFacts" : 12,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Проанализируй статистику последних 5 роликов про котов через MCP, чтобы понять, почему они плохо зашли. Канал с короткими видео про котов. Последние 5 роликов показали низкую вовлеченность. Используй статистику через MCP. Посмотри метрики удержания и точки, где люди уходят. Сравни эти ролики с теми, что хорошо зашли. Предложи 3 идеи для следующих видео. Готовность считается, когда есть отчёт с цифрами по каждому ролику. Ограничения: не публикуй ничего; Не трогай расписание.",
+    "rewriteSeconds" : 21.455604583,
+    "tokensPerSecond" : 13.755309792061158,
+    "totalFacts" : 12,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 521,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.2698295,
+    "id" : "f-ru-slow-api",
+    "keptFacts" : 11,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Найди причину задержки ответа на 2 секунды в ручке заказов, которая началась после обновления на прошлой неделе.\n\nКонтекст:\n- Раньше задержка составляла 200 миллисекунд.\n\nТребования:\n- Сначала покажи причину, потом предложу решение.\n- Не добавляй кэш: это не решение.\n- Не создавай индексы в базе данных сам: скажи, какие нужны.\n\nОграничения:\n- Не создавай индексы самостоятельно.\n\nТакже сказано:\n- Началось где-то после обновления на прошлой неделе, но я не уверен, что из-за него.\n- Там Eloquent, может, лишние запросы.",
+    "rewriteSeconds" : 9.801687041,
+    "tokensPerSecond" : 13.956139873637799,
+    "totalFacts" : 11,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 344,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.169439625,
+    "id" : "f-ru-cv",
+    "keptFacts" : 13,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Переделай резюме под английскую компанию: одна страница, не больше.\n\n**Контекст**\n- Опыт работы: 7 лет в PHP, последние 4 года в Laravel.\n- Образование: колледж, должно быть в самый конец.\n\n**Требования**\n- Не выдумывай цифры: если чего-то не хватает, спроси.\n- Фото не надо.\n- Тон: без хвастовства.\n\n**Ограничения**\n- Не больше одной страницы.",
+    "rewriteSeconds" : 7.93197175,
+    "tokensPerSecond" : 15.470133642617004,
+    "totalFacts" : 13,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 308,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.931117458,
+    "id" : "f-ru-bot-idea",
+    "keptFacts" : 10,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "телефон"
+    ],
+    "mode" : "universal",
+    "output" : "Посоветуй, как лучше сделать бота для напоминания маме пить таблетки: звонок или сообщение/голосовое.\n\nКонтекст:\n- Требуется напоминание о приёме таблеток 2 раза в день: утром и вечером.\n- Нужно видеть, что мама выпила таблетки.\n\nТребования:\n- Посоветуй, что проще сделать.\n\nОграничения:\n- Пока не пишем код.",
+    "rewriteSeconds" : 9.133765542,
+    "tokensPerSecond" : 13.62162584044511,
+    "totalFacts" : 11,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 409,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+      "Создай Docker-образ с размером не более 300 мегабайт."
+    ],
+    "detectedLanguage" : "kk",
+    "firstTokenSeconds" : 1.408949666,
+    "id" : "f-ru-docker",
+    "keptFacts" : 10,
+    "lang" : "ru",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Создай Docker-образ с размером не более 300 мегабайт.\n- Используй базовый образ, который можно менять.\n- Обязательно включи расширения gd и redis.\n- В финальном образе не должно быть Composer.\n- Проверь, что контейнер успешно стартует и возвращает код 200 на эндпоинт health.\n\nКонтекст:\n- Текущий размер образа составляет 1,5 гигабайта.\n\nТакже сказано:\n- Базовый образ можно менять, но PHP остаётся 8 3.",
+    "rewriteSeconds" : 17.180840375,
+    "tokensPerSecond" : 15.266188846098988,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 328,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.053023209,
+    "id" : "f-ru-meeting",
+    "keptFacts" : 13,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Запиши итоги созвона коротко для чата.\n\nКонтекст:\n- Релиз переносится с пятницы на вторник, потому что тестировщик заболел.\n- Аня доделывает платежи до понедельника.\n- Я пишу документацию.\n- По дизайну решили ничего не менять, хотя Игорь был против.\n\nТребования:\n- Следующий созвон в четверг в 4.\n\nОграничения:\n- Сделай коротко.",
+    "rewriteSeconds" : 7.232649375,
+    "tokensPerSecond" : 17.26662486840307,
+    "totalFacts" : 13,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 520,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "kk",
+    "firstTokenSeconds" : 1.212845708,
+    "id" : "f-ru-landing",
+    "keptFacts" : 12,
+    "lang" : "ru",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Ограничения и формат\n- Дай ровно 3 варианта.\n\n# Контекст\n- Продаётся онлайн-обучение игре на гитаре для взрослых.\n- Главное преимущество: можно заниматься по 15 минут в день и не нужно знать ноты.\n- Целевая аудитория: люди примерно 35 лет и старше, которые мечтали, но стеснялись.\n\n# Задача\nНапиши 3 варианта заголовка для лендинга онлайн-курсов по гитаре для взрослых.\n- Не использовать восклицательные знаки.\n- Не использовать слово «уникальный».\n\n# Также сказано\n- Мне нужен текст для главной страницы, ну лендинга.",
+    "rewriteSeconds" : 9.444810375,
+    "tokensPerSecond" : 16.01082380577282,
+    "totalFacts" : 12,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 614,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "PostgreSQL"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.17456725,
+    "id" : "f-ru-messy-migrate",
+    "keptFacts" : 12,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Перенести данные клиентов из старой базы MySQL в новую базу PostgreSQL.\n\nКонтекст:\n- Старая база: MySQL.\n- Новая база: PostgreSQL.\n\nТребования:\n- Перенести только клиентов, которые заходили за последний год примерно 20000, наверное.\n- Склеить дубликаты по почте: оставить последний по дате как главный.\n- Сначала выполнить прогон без записи данных, показать результат (сколько записей получится).\n- После подтверждения команды выполнить перенос с записью.\n\nОграничения:\n- Не менять старую базу MySQL.\n- Не переносить данные до подтверждения результата тестового прогона.\n\nТакже сказано:\n- У нас 2 базы старая mysql",
+    "rewriteSeconds" : 19.024152208,
+    "tokensPerSecond" : 13.677448648803106,
+    "totalFacts" : 12,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 460,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.120452125,
+    "id" : "f-ru-question-tax",
+    "keptFacts" : 10,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Объясни варианты получения оплаты от клиента в США на карту физического лица, проживающего в Испании, при заработке около 800 евро в месяц.\n\n**Контекст**\n- Клиент находится в США, я живу в Испании.\n\n**Требования**\n- Объясни, какие варианты существуют.\n- Расскажи, что будет, если ничего не делать.\n\n**Ограничения**\n- Не нужно давать ссылки на законы.\n\n**Также сказано**\n- Он платит мне на карту как физлицу, это вообще нормально?\n- Мне что, автономо открывать?",
+    "rewriteSeconds" : 11.436629875,
+    "tokensPerSecond" : 13.446731503947735,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 275,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.962676875,
+    "id" : "f-ru-ui-fix",
+    "keptFacts" : 10,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "Исправь проблему, когда меню на мобильном вылезает за экран при открытии клавиатуры.\n- Используй компонент BottomSheet.\n- Оставь анимацию как есть.\n- Не исправляй проблему через таймаут, так как такой костыль уже был.\nТакже сказано:\n- Только на айфоне, на андроиде нормально.",
+    "rewriteSeconds" : 8.052603458,
+    "tokensPerSecond" : 14.606875101574508,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 383,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 1.042718417,
+    "id" : "f-en-support",
+    "keptFacts" : 11,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Write a reply to a customer who ordered on the fifth of December and has not received the item yet.\n\nContext:\n- The customer has the choice between a refund or a resend.\n\nConstraints:\n- Do not apologize more than once.\n- Do not promise a specific delivery date because the courier's schedule is unknown.\n\nAlso mentioned:\n- And it still hasn't arrived.\n- Apologize once, not 10 times.",
+    "rewriteSeconds" : 7.180947708,
+    "tokensPerSecond" : 14.687227244575505,
+    "totalFacts" : 11,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 603,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 1.037784,
+    "id" : "f-en-cli",
+    "keptFacts" : 12,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Modify the import command to handle files larger than 2 gigs by streaming them line by line instead of loading everything into memory. The current implementation loads entire files into memory and crashes on large files. The goal is to support files bigger than 2 gigs. Keep the same flags that existing scripts depend on. Add a progress bar, but only when running in a terminal (not in CI). The task is done when a big sample file imports under 500 megs of memory and all tests pass. Constraints: do not change the flags used by dependent scripts; Do not show the progress bar in CI environments.",
+    "rewriteSeconds" : 16.536615791,
+    "tokensPerSecond" : 14.210204059490444,
+    "totalFacts" : 12,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

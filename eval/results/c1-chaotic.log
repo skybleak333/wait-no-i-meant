@@ -1,0 +1,26 @@
+PASS chaos-ru-telegram-bot [claudeCode] facts 9/9 · 15.6s
+FAIL chaos-ru-laptop [universal] facts 7/8 · missed ["macbook|макбук"] · checker+ ["МакBook"] · 7.2s
+PASS chaos-ru-research-shop [claudeCode] facts 9/9 · 10.2s
+PASS chaos-ru-migration [claudeGoal] facts 9/9 · 10.7s
+PASS chaos-en-user-service [codex] facts 10/10 · 8.1s
+FAIL chaos-ru-mixed-terms [claudeCode] facts 9/10 · missed ["\\bрол"] · 15.5s
+# Оценка: хаос · после
+
+- Примеров: 6, прошли все проверки: 4
+- Сохранено фактов: 53 из 55 (96.4%)
+- Нарушений «не должно быть»: 0
+- Примеров, где сверка нашла выдуманные числа или названия: 1
+- Неверный язык результата: 0
+- Нарушения лимита /goal: 0
+- Время переписывания: медиана 10.7 с, 90-й процентиль 15.6 с
+- Скорость генерации: 20.3 ток/с в среднем
+
+| Пример | Режим | Факты | Нарушения | Язык | Лимит | Выдумки (сверка) | Время, с |
+|---|---|---|---|---|---|---|---|
+| chaos-ru-telegram-bot | claudeCode | 9/9 | — | ✓ | ✓ | — | 15.6 |
+| chaos-ru-laptop | universal | 7/8 | — | ✓ | ✓ | МакBook | 7.2 |
+| chaos-ru-research-shop | claudeCode | 9/9 | — | ✓ | ✓ | — | 10.2 |
+| chaos-ru-migration | claudeGoal | 9/9 | — | ✓ | ✓ | — | 10.7 |
+| chaos-en-user-service | codex | 10/10 | — | ✓ | ✓ | — | 8.1 |
+| chaos-ru-mixed-terms | claudeCode | 9/10 | — | ✓ | ✓ | — | 15.5 |
+

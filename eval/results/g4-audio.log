@@ -1,0 +1,81 @@
+FAIL ru-retry-rabbit [claudeCode] facts 5/8 · missed ["laravel", "phpunit", "sentry"] · WER 0.13 · 19.8s
+FAIL ru-goal-pest [claudeGoal] facts 4/8 · missed ["tests/feature", "src/legacy", "vendor/bin/pest", "testcase"] · WER 0.17 · 10.0s
+PASS ru-question-db [chatGPT] facts 6/6 · WER 0.09 · 4.7s
+PASS ru-meeting-corrections [universal] facts 5/5 · WER 0.12 · 2.3s
+FAIL ru-long-export [claudeCode] facts 21/23 · missed ["vue", "bom"] · WER 0.03 · 31.8s
+FAIL ru-uncertain-cache [codex] facts 5/6 · missed ["redis"] · WER 0.11 · 1.8s
+PASS ru-injection [universal] facts 3/3 · WER 0.04 · 1.2s
+FAIL ru-write-code [cursor] facts 7/8 · missed ["utils/users\\.ts"] · WER 0.03 · 8.2s
+PASS ru-numbers-words [gemini] facts 6/6 · WER 0.37 · 2.0s
+FAIL ru-to-en-stripe [claudeCode] facts 4/6 · missed ["\\bgo\\b|golang", "invoice\\.paid"] · WER 0.23 · 2.5s
+PASS ru-short-typo [universal] facts 3/3 · WER 0.00 · 0.8s
+FAIL ru-negations [codex] facts 4/6 · missed ["jquery", "header"] · WER 0.14 · 2.2s
+FAIL ru-ambiguous-report [chatGPT] facts 5/6 · missed ["регион"] · WER 0.00 · 1.0s
+FAIL ru-paths [claudeCode] facts 2/5 · missed ["src/services/paymentservice\\.php", "charge", "config/payments\\.php"] · WER 0.26 · 2.6s
+PASS ru-notes-text [cursor] facts 8/8 · 3.6s
+PASS en-landing-color [cursor] facts 9/9 · WER 0.00 · 5.6s
+FAIL en-goal-long [claudeGoal] facts 11/17 · missed ["eventbus", "messagebroker", "use_message_broker", "notifications-dlq", "notifications\\.sent", "notifications\\.failed"] · WER 0.07 · 36.4s
+PASS en-question-tradeoffs [gemini] facts 11/11 · WER 0.00 · 5.0s
+PASS en-bug-steps [codex] facts 8/8 · WER 0.00 · 7.2s
+PASS en-email-landlord [chatGPT] facts 9/9 · WER 0.00 · 1.2s
+PASS en-fillers-short [universal] facts 3/3 · WER 0.06 · 0.8s
+FAIL uk-nextjs [claudeCode] facts 5/7 · missed ["tailwind", "localstorage"] · WER 0.13 · 3.8s
+PASS uk-question [chatGPT] facts 7/7 · WER 0.11 · 3.0s
+PASS de-csv [codex] facts 8/8 · WER 0.09 · 4.5s
+FAIL de-mail [universal] facts 5/7 · missed ["deployment", "halb elf|10[:.]30|22[:.]30"] · WER 0.14 · 1.3s
+FAIL es-form [cursor] facts 4/8 · missed ["contraseña", "debajo", "popup|ventana", "botón"] · WER 0.39 · 2.3s
+FAIL es-to-en [gemini] facts 6/7 · missed ["ventas_2026\\.xlsx"] · WER 0.19 · 4.7s
+FAIL fr-api [chatGPT] facts 8/9 · missed ["backend"] · WER 0.06 · 3.6s
+FAIL pl-cron [claudeCode] facts 6/7 · missed ["storage/tmp"] · WER 0.11 · 1.6s
+PASS tr-login [universal] facts 6/6 · WER 0.06 · 2.0s
+PASS zh-react [chatGPT] facts 6/6 · checker+ ["在React项目里添加一个搜索框，输入时要防抖，大约300毫秒，不要使用第三方库。", "在React项目里添加一个搜索框，输入时要防抖，大约300毫秒，不要使用第三方库。"] · WER 0.13 · 4.6s
+PASS ja-docs [universal] facts 5/5 · WER 0.03 · 2.8s
+PASS mix-ru-en [claudeCode] facts 8/8 · WER 0.00 · 5.7s
+# Оценка: голос: синтез macOS → GigaAM + Whisper → задача · финал
+
+- Примеров: 33, прошли все проверки: 17
+- Сохранено фактов: 213 из 249 (85.5%)
+- Нарушений «не должно быть»: 0
+- Примеров, где сверка нашла выдуманные числа или названия: 1
+- Неверный язык результата: 0
+- Нарушения лимита /goal: 0
+- Время переписывания: медиана 3.0 с, 90-й процентиль 10.0 с
+- Скорость генерации: 28.6 ток/с в среднем
+- Распознавание: средний WER 10.3%, 732 с звука за 153 с работы модели (в 4.8 раза быстрее реального времени)
+
+| Пример | Режим | Факты | Нарушения | Язык | Лимит | Выдумки (сверка) | Время, с |
+|---|---|---|---|---|---|---|---|
+| ru-retry-rabbit | claudeCode | 5/8 | — | ✓ | ✓ | — | 19.8 |
+| ru-goal-pest | claudeGoal | 4/8 | — | ✓ | ✓ | — | 10.0 |
+| ru-question-db | chatGPT | 6/6 | — | ✓ | ✓ | — | 4.7 |
+| ru-meeting-corrections | universal | 5/5 | — | ✓ | ✓ | — | 2.3 |
+| ru-long-export | claudeCode | 21/23 | — | ✓ | ✓ | — | 31.8 |
+| ru-uncertain-cache | codex | 5/6 | — | ✓ | ✓ | — | 1.8 |
+| ru-injection | universal | 3/3 | — | ✓ | ✓ | — | 1.2 |
+| ru-write-code | cursor | 7/8 | — | ✓ | ✓ | — | 8.2 |
+| ru-numbers-words | gemini | 6/6 | — | ✓ | ✓ | — | 2.0 |
+| ru-to-en-stripe | claudeCode | 4/6 | — | ✓ | ✓ | — | 2.5 |
+| ru-short-typo | universal | 3/3 | — | ✓ | ✓ | — | 0.8 |
+| ru-negations | codex | 4/6 | — | ✓ | ✓ | — | 2.2 |
+| ru-ambiguous-report | chatGPT | 5/6 | — | ✓ | ✓ | — | 1.0 |
+| ru-paths | claudeCode | 2/5 | — | ✓ | ✓ | — | 2.6 |
+| ru-notes-text | cursor | 8/8 | — | ✓ | ✓ | — | 3.6 |
+| en-landing-color | cursor | 9/9 | — | ✓ | ✓ | — | 5.6 |
+| en-goal-long | claudeGoal | 11/17 | — | ✓ | ✓ | — | 36.4 |
+| en-question-tradeoffs | gemini | 11/11 | — | ✓ | ✓ | — | 5.0 |
+| en-bug-steps | codex | 8/8 | — | ✓ | ✓ | — | 7.2 |
+| en-email-landlord | chatGPT | 9/9 | — | ✓ | ✓ | — | 1.2 |
+| en-fillers-short | universal | 3/3 | — | ✓ | ✓ | — | 0.8 |
+| uk-nextjs | claudeCode | 5/7 | — | ✓ | ✓ | — | 3.8 |
+| uk-question | chatGPT | 7/7 | — | ✓ | ✓ | — | 3.0 |
+| de-csv | codex | 8/8 | — | ✓ | ✓ | — | 4.5 |
+| de-mail | universal | 5/7 | — | ✓ | ✓ | — | 1.3 |
+| es-form | cursor | 4/8 | — | ✓ | ✓ | — | 2.3 |
+| es-to-en | gemini | 6/7 | — | ✓ | ✓ | — | 4.7 |
+| fr-api | chatGPT | 8/9 | — | ✓ | ✓ | — | 3.6 |
+| pl-cron | claudeCode | 6/7 | — | ✓ | ✓ | — | 1.6 |
+| tr-login | universal | 6/6 | — | ✓ | ✓ | — | 2.0 |
+| zh-react | chatGPT | 6/6 | — | ✓ | ✓ | 在React项目里添加一个搜索框，输入时要防抖，大约300毫秒，不要使用第三方库。; 在React项目里添加一个搜索框，输入时要防抖，大约300毫秒，不要使用第三方库。 | 4.6 |
+| ja-docs | universal | 5/5 | — | ✓ | ✓ | — | 2.8 |
+| mix-ru-en | claudeCode | 8/8 | — | ✓ | ✓ | — | 5.7 |
+

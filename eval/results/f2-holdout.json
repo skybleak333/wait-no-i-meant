@@ -1,0 +1,266 @@
+[
+  {
+    "attempts" : 1,
+    "characters" : 253,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 6.248053166,
+    "id" : "h-ru-deploy",
+    "keptFacts" : 8,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Добавить стадию в GitLab CI, которая перед деплоем запускает миграции на копии базы, и если миграции падают, останавливать деплой. Вывести уведомление в канал releases, а не в канал deploys.\n\nТакже сказано:\n- В Slack уведомление, в канал releases.",
+    "rewriteSeconds" : 10.091179958,
+    "tokensPerSecond" : 17.56515953228437,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+      "deploys"
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 153,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.540227667,
+    "id" : "h-ru-goal-coverage",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Поднять покрытие тестами модуля billing до 80 процентов. Не трогать модуль auth. Остановиться, если для этого придётся менять публичные интерфейсы.",
+    "rewriteSeconds" : 1.647332083,
+    "tokensPerSecond" : 45.813976928081225,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 143,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.548815042,
+    "id" : "h-ru-question",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "легаси|legacy"
+    ],
+    "mode" : "chatGPT",
+    "output" : "Понять, стоит ли переходить с Webpack на Vite в проекте с 300 страницами и большим количеством старых кодов. Что может сломаться? Код не нужен.",
+    "rewriteSeconds" : 2.220751417,
+    "tokensPerSecond" : 29.62006523668245,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 123,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.497696167,
+    "id" : "h-ru-mobile",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "Сделать аватар на экране профиля в мобильном приложении на Flutter круглым, размером 72 точки, и по тапу открывать галерею.",
+    "rewriteSeconds" : 2.964630167,
+    "tokensPerSecond" : 18.361119146934243,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 230,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.520987958,
+    "id" : "h-en-ci",
+    "keptFacts" : 7,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Find out what changed in the nightly job that rebuilt the search index, causing it to take 4 hours instead of 1 hour.\n\nAlso mentioned:\n- Something changed last week.\n- Don't optimize anything yet, I just want to know what changed.",
+    "rewriteSeconds" : 2.394407458,
+    "tokensPerSecond" : 15.709838204918045,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 134,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.345660917,
+    "id" : "h-en-copy",
+    "keptFacts" : 7,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Rewrite the onboarding welcome text to be friendlier. Max 2 sentences. Mention the free trial is 14 days. Don't use exclamation marks.",
+    "rewriteSeconds" : 1.454568125,
+    "tokensPerSecond" : 32.14468414174153,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 143,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 0.733834709,
+    "id" : "h-de-api",
+    "keptFacts" : 5,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Ein neuer Endpunkt GET /api/v2/orders erstellen mit Paginierung, 50 Einträge pro Seite. Authentifizierung über den bestehenden JWT-Mechanismus.",
+    "rewriteSeconds" : 2.111029834,
+    "tokensPerSecond" : 33.10191417335693,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 97,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 0.658060167,
+    "id" : "h-uk-bot",
+    "keptFacts" : 6,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Створити Telegram бота, який щоранку о 9 годині надсилає курс долара. Не використовуй платні API.",
+    "rewriteSeconds" : 2.227747167,
+    "tokensPerSecond" : 28.156341928056708,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

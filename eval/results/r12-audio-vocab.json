@@ -1,0 +1,265 @@
+[
+  {
+    "asrComputeSeconds" : 5.612702416,
+    "asrWordErrorRate" : 0.056179775280898875,
+    "attempts" : 1,
+    "audioSeconds" : 36.32,
+    "characters" : 330,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 5.3806405,
+    "id" : "ru-retry-rabbit",
+    "keptFacts" : 7,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "laravel"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Настроить воркер Lervil, чтобы при сбое он повторял попытку 5 раз с экспоненциальной задержкой, начиная с 10 секунд.\nУ приложения Lervil есть очередь на RabbitMQ. Повторы: 5 раз. Не трогать файл Docker Compose, так как он используется другим человеком. Тесты должны быть на PHPUnit. Логи должны отправляться в Sentry, а не в файл.",
+    "rewriteSeconds" : 13.875104583,
+    "tokensPerSecond" : 22.101688569006672,
+    "totalFacts" : 8,
+    "transcript" : "Так, короче, смотри, мне нужно, ну, в общем, сделать такую штуку. Значит, у нас есть Lervil приложение, и там, эээ, очередь на RabbitMQ. И надо чтобы, ну как бы, воркер, когда падает, он ретраил три раза. Нет, подожди, не три, а пять раз. И между попытками экспоненциальная задержка, начиная с 10 секунд. А, и еще, важно, чтобы не трогать файл Docker Compose, потому что там сейчас другой человек работает. Ну и тесты на это дело, на PHPUnit. И да, логи пусть пишет в Sentry, а не файл.",
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 10.2535855,
+    "asrWordErrorRate" : 0.03153153153153153,
+    "attempts" : 1,
+    "audioSeconds" : 93.088,
+    "characters" : 1300,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 2.755238333,
+    "id" : "ru-long-export",
+    "keptFacts" : 20,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "vue",
+      "бэкенд|backend|сервер",
+      "пятидесяти тысяч|50 ?000"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Добавить экспорт заказов в CSV в админке на ВУ, с учётом фильтров и прав доступа.\n\nКонтекст:\n- Админка на ВУ, раздел \"Заказы\", таблица заказов.\n- Экспорт должен включать только отфильтрованные заказы (по дате, статусу, менеджеру).\n- Колонки в CSV: номер заказа, дата, сумма (с копейками), статус, имя клиента, способ оплаты.\n- Сумма в рублях с копейками (бухгалтерия ругается, если без копеек).\n- Разделитель — точка с запятой (Excel русский, не понимает запятую).\n- Кодировка — UTF-8 с BOM, иначе Excel показывает кракозябры.\n- Кнопка экспорта — справа над таблицей, рядом с кнопкой \"Обновить\".\n- Доступ к экспорту только для ролей admin и accountant. У остальных кнопку не показывать.\n- Проверка прав должна быть на бэкинге, а не только на фронте.\n- Если количество заказов больше 50 1000, то лучше делать экспорт в фоне через очередь и присылать ссылку на почту, но это не уверен.\n- Временно сделать ограничение и показать сообщение. Очередь добавляется позже.\n\nТребования:\n1. При количестве заказов больше 50 1000 — показывать сообщение, не делать экспорт.\n\nОграничения:\n- Не трогать существующий экспорт в PDF — он отдельный, делает другая команда.\n- Не писать тесты на фронтенде.\n- Тесты на бэкинге обязательны.\n\nТакже сказано:\n- Ох, ладно, давай я расскажу, что нужно сделать, это будет долго.",
+    "rewriteSeconds" : 29.656104083,
+    "tokensPerSecond" : 22.125066771623306,
+    "totalFacts" : 23,
+    "transcript" : "Ох, ладно, давай я расскажу, что нужно сделать, это будет долго. Значит, у нас есть админка на ВУ, раздел заказы, там таблица заказов. Нужно добавить экспорт в CSV. Экспортироваться должны те заказы, которые сейчас отфильтрованы, то есть с учетом всех фильтров, а не все подряд. Фильтры там по дате, по статусу и по менеджеру. Так, дальше. Колонки в CSV, номер заказа, дата, сумма, статус, имя клиента. Сумму в рублях, без копеек, ну то есть округлять. Хотя нет, подожди, с копейками, бухгалтерия ругаться будет. Так, с копейками. Разделитель точка с запятой, потому что Excel у нас русский и запятой он не понимает. Кодировка UTF-8 с Бом, иначе опять же Excel кракозябры показывает. Кнопка экспорта справа над таблицей, рядом с кнопкой обновить. Доступ к экспорту только у роли admin и у роли accountant, у остальных кнопку не показывать. И на букенде тоже проверять права, не только на фронте. Если заказов больше 50 тысяч, то, ну, наверное, лучше делать экспорт в фоне через очередь и присылать ссылку на почту, но это я не уверен. Можно пока сделать просто ограничение и показать сообщение. Давай и так, ограничение и сообщение. Очередь потом. А, и вернусь к колонкам, еще нужна колонка способ оплаты, я забыл. И вот еще, не трогай существующий экспорт в PDF, он отдельный, его другая команда делает. Тесты на бэкинг обязательно, на фронт не надо.",
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 3.819022292,
+    "asrWordErrorRate" : 0.07894736842105263,
+    "attempts" : 2,
+    "audioSeconds" : 14.304,
+    "characters" : 319,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.812330792,
+    "id" : "ru-uncertain-cache",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "покажи|сообщ|расскажи|доложи"
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Найди, что именно тормозит загрузку страницы каталога, которая занимает 3 секунды.\n1. Определи, что именно тормозит загрузку.\n\nКонтекст:\n- Рассматривается возможность кеширования запроса категории в Redis, но не уверен, что именно это проблема.\n\nОграничения:\n- Не делай выводы о том, что нужно кешировать в Redis.",
+    "rewriteSeconds" : 12.746003167,
+    "tokensPerSecond" : 18.37639973872101,
+    "totalFacts" : 6,
+    "transcript" : "У нас страница каталога грузится секунды 3. Может быть, стоит закешировать запрос категории Redis, но я не уверен, что дело в нем. Сначала найди, что именно тормозит, и покажи мне, а потом уже будем решать, что делать.",
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 4.136100541,
+    "asrWordErrorRate" : 0,
+    "attempts" : 1,
+    "audioSeconds" : 13.152,
+    "characters" : 364,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.861064125,
+    "id" : "ru-write-code",
+    "keptFacts" : 7,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "utils/users\\.ts"
+    ],
+    "mode" : "cursor",
+    "output" : "Напиши функцию на TypeScript, которая принимает массив пользователей и возвращает только тех, у кого email подтверждён, и отсортированных по дате регистрации, сначала новые.\n1. Функция должна фильтровать пользователей по подтверждённому email.\n2. Пользователи должны быть отсортированы по дате регистрации в порядке возрастания.\n3. Функция положи в Utils Users TS.",
+    "rewriteSeconds" : 5.838370875,
+    "tokensPerSecond" : 22.77409428636267,
+    "totalFacts" : 8,
+    "transcript" : "Напиши функцию на TypeScript, которая принимает массив пользователей и возвращает только тех, у кого email подтвержден, и отсортированных по дате регистрации, сначала новые. Функцию положи в Utils Users TS.",
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 4.446552291,
+    "asrWordErrorRate" : 0.2,
+    "attempts" : 2,
+    "audioSeconds" : 13.28,
+    "characters" : 427,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "Laravel"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 1.047951708,
+    "id" : "ru-to-en-stripe",
+    "keptFacts" : 4,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "\\bgo\\b|golang",
+      "invoice\\.paid"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Process Stripe webhooks in our Laravel application for invoice paid events.\n\nContext:\n- The webhooks must be validated with a signature.\n- If the event is received twice, do not process it again.\n\nRequirements:\n1. Handle only invoice paid events.\n2. Skip processing if the event has already been processed.\n\nConstraints:\n- Do not write any code.\n- Do not process duplicate events.\n- Use existing Laravel webhook handling logic.",
+    "rewriteSeconds" : 10.857693666,
+    "tokensPerSecond" : 16.070563893558198,
+    "totalFacts" : 6,
+    "transcript" : "Короче, надо в нашем букенде на голы обработать вебхуки от Stripe. Но, события invoice paid. Подпись вебхука обязательно проверять. Если событие пришло второй раз, то, эээ, не обрабатывать повторно.",
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 4.42262875,
+    "asrWordErrorRate" : 0.22727272727272727,
+    "attempts" : 1,
+    "audioSeconds" : 9.12,
+    "characters" : 178,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.07452725,
+    "id" : "ru-negations",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Сделать выпадающее меню в шапке сайта.\n\nКонтекст:\n- Не использовать jQuery.\n- Не добавлять новых зависимостей.\n\nОграничения:\n- Не изменять публичные API компонентов Header.",
+    "rewriteSeconds" : 3.839827625,
+    "tokensPerSecond" : 19.984354067524592,
+    "totalFacts" : 6,
+    "transcript" : "Нужно сделать выпадающее меню в шапке сайта. Только не используй в шквере. И никаких новых зависимостей. И публичные API компоненты хедера не меняй.",
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  },
+  {
+    "asrComputeSeconds" : 4.750551167,
+    "asrWordErrorRate" : 0.13333333333333333,
+    "attempts" : 1,
+    "audioSeconds" : 14.528,
+    "characters" : 167,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 1.302212667,
+    "id" : "uk-nextjs",
+    "keptFacts" : 5,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "tailwind",
+      "localstorage"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Зробити темну тему для проекту на Next.js та Steelwind.\nПеремикач теми у правому верхньому куті. Вибір теми зберігати в Local Storage. За замовчуванням — система теми.",
+    "rewriteSeconds" : 5.330410917,
+    "tokensPerSecond" : 18.939615770021227,
+    "totalFacts" : 7,
+    "transcript" : "Так, дивись, у нас проект на Next.js Steelwind. Треба зробити темну тему. Перемикач у правому верхньому куті. Вибір користувача зберігати в Local Storage. І за замовчуванням брати системну тему.",
+    "viaAudio" : true,
+    "violations" : [
+
+    ]
+  }
+]

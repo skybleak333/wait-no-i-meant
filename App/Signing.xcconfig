@@ -1,0 +1,10 @@
+// Подпись по умолчанию — ad-hoc: собирается на любом Mac без аккаунта разработчика.
+// Минус: после каждой сборки macOS заново просит «Универсальный доступ» и микрофон.
+// Чтобы разрешения сохранялись, создайте рядом Signing.local.xcconfig:
+//   MEANT_TEAM = XXXXXXXXXX
+//   MEANT_SIGN_IDENTITY = Apple Development: Имя (YYYYYYYYYY)
+//   MEANT_ENTITLEMENTS = App/Meant/Resources/Meant.entitlements
+MEANT_TEAM =
+MEANT_SIGN_IDENTITY = -
+MEANT_ENTITLEMENTS = App/Meant/Resources/MeantAdHoc.entitlements
+#include? "Signing.local.xcconfig"

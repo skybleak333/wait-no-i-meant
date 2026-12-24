@@ -1,0 +1,26 @@
+PASS chaos-ru-telegram-bot [claudeCode] facts 9/9 · checker+ ["Разберись с медленной реакцией нашего бота в Telegram."] · 24.2s
+PASS chaos-ru-laptop [universal] facts 8/8 · 7.7s
+PASS chaos-ru-research-shop [claudeCode] facts 9/9 · 11.8s
+PASS chaos-ru-migration [claudeGoal] facts 9/9 · 10.4s
+PASS chaos-en-user-service [codex] facts 10/10 · 9.3s
+PASS chaos-ru-mixed-terms [claudeCode] facts 10/10 · 8.3s
+# Оценка: chaotic · Qwen3.5-4B · финал
+
+- Примеров: 6, прошли все проверки: 6
+- Сохранено фактов: 55 из 55 (100.0%)
+- Нарушений «не должно быть»: 0
+- Примеров, где сверка нашла выдуманные числа или названия: 0
+- Неверный язык результата: 0
+- Нарушения лимита /goal: 0
+- Время переписывания: медиана 10.4 с, 90-й процентиль 24.2 с
+- Скорость генерации: 17.6 ток/с в среднем
+
+| Пример | Режим | Факты | Нарушения | Язык | Лимит | Выдумки (сверка) | Время, с |
+|---|---|---|---|---|---|---|---|
+| chaos-ru-telegram-bot | claudeCode | 9/9 | — | ✓ | ✓ | Разберись с медленной реакцией нашего бота в Telegram. | 24.2 |
+| chaos-ru-laptop | universal | 8/8 | — | ✓ | ✓ | — | 7.7 |
+| chaos-ru-research-shop | claudeCode | 9/9 | — | ✓ | ✓ | — | 11.8 |
+| chaos-ru-migration | claudeGoal | 9/9 | — | ✓ | ✓ | — | 10.4 |
+| chaos-en-user-service | codex | 10/10 | — | ✓ | ✓ | — | 9.3 |
+| chaos-ru-mixed-terms | claudeCode | 10/10 | — | ✓ | ✓ | — | 8.3 |
+

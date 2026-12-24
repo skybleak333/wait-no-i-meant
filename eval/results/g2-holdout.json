@@ -1,0 +1,266 @@
+[
+  {
+    "attempts" : 1,
+    "characters" : 388,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 5.341364458,
+    "id" : "h-ru-deploy",
+    "keptFacts" : 8,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Добавить стадию в GitLab CI, которая перед деплоем запускает миграции на копии базы, и если миграции падают — останавливать деплой.\n- Стадия должна запускать миграции на копии базы.\n- Если миграции завершаются с ошибкой — деплой должен останавливаться.\n- После успешного деплоя — отправлять уведомление в канал Slack в канал releases.\n\nКонтекст:\n- Деплой происходит через GitLab CI.",
+    "rewriteSeconds" : 14.070804792,
+    "tokensPerSecond" : 20.422482314649532,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 166,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.402580541,
+    "id" : "h-ru-goal-coverage",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Поднять покрытие тестами модуля billing до 80 процентов. Ограничения: не трогать модуль auth; Остановиться, если для этого придётся менять публичные интерфейсы.",
+    "rewriteSeconds" : 1.80819525,
+    "tokensPerSecond" : 41.505386039448716,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 266,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.395681833,
+    "id" : "h-ru-question",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Понять, стоит ли переходить с Webpack на Vite в проекте с 300 страницами и большим количеством старых кодов.\n\n**Контекст**\n- Проект содержит 300 страниц и много legacy-кода.\n\n**Требования**\n- Уточни, что может сломаться при переходе.\n\n**Ограничения**\n- Код не нужен.",
+    "rewriteSeconds" : 3.9547693329999998,
+    "tokensPerSecond" : 24.591755656315797,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 122,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.40194375,
+    "id" : "h-ru-mobile",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "В мобильном приложении на Flutter сделать аватар на экране профиля круглым размером 72 точки. По тапу — открывать галерею.",
+    "rewriteSeconds" : 2.5492795,
+    "tokensPerSecond" : 19.79081112639401,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 219,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.408308791,
+    "id" : "h-en-ci",
+    "keptFacts" : 7,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Find out what changed in the nightly job that rebuilt the search index, causing it to take 4 hours now (was one hour before).\n\nConstraints:\n- Do not optimize anything yet.\n\nAlso mentioned:\n- Something changed last week.",
+    "rewriteSeconds" : 2.553145916,
+    "tokensPerSecond" : 19.92273772569616,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 134,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.28279225,
+    "id" : "h-en-copy",
+    "keptFacts" : 7,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Rewrite the onboarding welcome text to be friendlier. Max 2 sentences. Mention the free trial is 14 days. Don't use exclamation marks.",
+    "rewriteSeconds" : 1.149756042,
+    "tokensPerSecond" : 41.37194084048871,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 148,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 0.52596675,
+    "id" : "h-de-api",
+    "keptFacts" : 5,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Bitte einen neuen Endpunkt GET /api/v2/orders bauen, mit Paginierung, 50 Einträge pro Seite. Authentifizierung über den bestehenden JWT Mechanismus.",
+    "rewriteSeconds" : 1.220990166,
+    "tokensPerSecond" : 66.73102503303186,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 169,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 0.536944375,
+    "id" : "h-uk-bot",
+    "keptFacts" : 6,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Створити Telegram бота, який щоранку о 9 годині надсилає курс долара. Бот повинен відправляти курс долара щоранку о 9 годинах. Використовуйте лише API, яке не є платним.",
+    "rewriteSeconds" : 4.712903125,
+    "tokensPerSecond" : 25.05955861924723,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

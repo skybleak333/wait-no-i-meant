@@ -1,0 +1,201 @@
+[
+  {
+    "attempts" : 2,
+    "characters" : 244,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+      "Разберись с медленной реакцией нашего бота в Telegram."
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 8.758329166,
+    "id" : "chaos-ru-telegram-bot",
+    "keptFacts" : 7,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "баз",
+      "не уверен|возможно|может"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Разберись с медленной реакцией нашего бота в Telegram.\nБот сейчас отвечает медленно, иногда по 10 секунд. Убедись, что логи нормальные, чтобы было понятно, что происходит. В конце напиши, что нашел.\nОграничения: не трогай вебхуки: они работают.",
+    "rewriteSeconds" : 19.1469555,
+    "tokensPerSecond" : 17.115837543373907,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 328,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.971890791,
+    "id" : "chaos-ru-laptop",
+    "keptFacts" : 7,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "езж|поезд"
+    ],
+    "mode" : "universal",
+    "output" : "Подбери ноутбук для работы в рамках бюджета до 120000.\n\nКонтекст:\n- Пользователь программирует в основном на Python.\n- Иногда запускает Docker.\n\nТребования:\n- Бюджет: не более 120000.\n- Батарея должна держать долго, так как много ездит.\n- Вес не более 1,5 килограмма (хотя это не критично).\n\nОграничения:\n- Не предлагай MacBook.",
+    "rewriteSeconds" : 7.620330333,
+    "tokensPerSecond" : 17.25183686663059,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 725,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.187464333,
+    "id" : "chaos-ru-research-shop",
+    "keptFacts" : 8,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "150 ?(000|тыс)"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Подскажи, какие каналы продвижения лучше для интернет-магазина свечей ручной работы на Shopify, чтобы увеличить количество заказов.\n\nКонтекст:\n- Продаются свечи ручной работы.\n\nТребования:\n- Оцени примерную стоимость каждого канала.\n- Проведи анализ конкурентов: похожих магазинов свечей и то, что они делают.\n- Укажи бюджет на рекламу: максимум 200 000 рублей в месяц (исправлено с 200 000 и 200).\n\nОграничения:\n- Бюджет не может превышать 200 000 рублей в месяц.\n\nТакже сказано:\n- Я хочу понять как вообще получать больше заказов\n- Какие каналы лучше пинтерест или инстаграм или может реклама в гугле\n- Еще отдельно посмотри конкурентов\n- Бюджет на рекламу маленький примерно 200000 рублей в месяц максимум 200 хотя нет 150",
+    "rewriteSeconds" : 11.780464791,
+    "tokensPerSecond" : 15.826185014204476,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+      "\\b200( ?000)?\\b|двести"
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 352,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.354448417,
+    "id" : "chaos-ru-migration",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Перенести проект с Webpack 4 на Vite. Сейчас используется Webpack 4, сборка занимает по 3 минуты и очень медленная. Заменить старые плагины для SVG на аналоги, если они найдутся. Считаем работу выполненной, когда dev-сервер запускается и все страницы открываются без ошибок в консоли. Если аналогов для плагинов не найдется, оставить их как есть.",
+    "rewriteSeconds" : 9.77071525,
+    "tokensPerSecond" : 17.343815057995922,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 463,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 1.120250375,
+    "id" : "chaos-en-user-service",
+    "keptFacts" : 9,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "not sure|might|possibly|may"
+    ],
+    "mode" : "codex",
+    "output" : "Goal: Clean up the user service by unifying the three different ways to fetch a user into a single method.\n- Keep the implementation in Go; do not rewrite it.\n\nContext:\n- The user service is currently very messy.\n- The tests are flaky, especially the one involving the timezone, which likely fails around midnight; the exact failure time is not certain.\n\nConstraints:\n- Do not change the public API because the mobile app depends on it.\n- Do not rewrite the code.",
+    "rewriteSeconds" : 9.260811458,
+    "tokensPerSecond" : 16.23229177779901,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 422,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "PostgreSQL"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.052168959,
+    "id" : "chaos-ru-mixed-terms",
+    "keptFacts" : 10,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Добавить авторизацию через JWT-токены в сервер на FastAPI.\n\nКонтекст:\n- Сервер уже написан на FastAPI.\n\nТребования:\n- Использовать JWT-токены для логина и рефреша.\n- Время жизни токена: 15 минут.\n- Время жизни рефреша: 7 дней.\n- Хранить пароли в PostgreSQL, хешировать через bcrypt.\n\nОграничения:\n- Не делать регистрацию: это потом.\n- Не делать роли: это потом.\n\nТакже сказано:\n- Пароли храним в постгресе хэш через bcrypt",
+    "rewriteSeconds" : 12.955819917,
+    "tokensPerSecond" : 14.50701859312153,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "attempts" : 1,
+    "characters" : 289,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 4.428435833,
+    "id" : "chaos-ru-telegram-bot",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Понять, где тормозит бот в Telegram — возможно, база, возможно, сам API Telegram, и сделать нормальные логи, потому что сейчас вообще не понятно, что происходит. В конце напиши, что нашёл.\nБот в Telegram отвечает медленно, иногда до 10 секунд.\nОграничения: Вебхуки не трогай: они работают.",
+    "rewriteSeconds" : 9.374964958,
+    "tokensPerSecond" : 20.723169539703864,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 287,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "1.5"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.563159,
+    "id" : "chaos-ru-laptop",
+    "keptFacts" : 7,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "езж|поездк"
+    ],
+    "mode" : "universal",
+    "output" : "Выбрать ноутбук для работы по бюджету не более 120000.\n\nКонтекст:\n- Основная работа — на Python, иногда используется Docker.\n- Важно, чтобы батарея держала долго из-за частых поездок.\n- Вес не должен превышать 1,5 килограмма (хотя это не критично).\n\nОграничения:\n- Не предлагать MacBook.",
+    "rewriteSeconds" : 7.033952125,
+    "tokensPerSecond" : 22.361902473993105,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 386,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "Shopify"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.691397334,
+    "id" : "chaos-ru-research-shop",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Понять, какие каналы лучше для увеличения заказов в интернет-магазине на Shopify, продавающем свечи ручной работы — Пинтерест, Инстаграм или реклама в Гугле, и сколько это стоит, а также проанализировать конкурентов — таких же магазинов свечей — и что они делают.\nБюджет на рекламу — максимум 150 рублей в месяц. Нужно оценить стоимость каждого канала.\nОграничения: не нужно писать код.",
+    "rewriteSeconds" : 15.276253625,
+    "tokensPerSecond" : 20.801516953088438,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 554,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.692284458,
+    "id" : "chaos-ru-migration",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Перенести проект с Webpack на Vite, чтобы сборка стала быстрее, и чтобы дев-сервер запускался с открытием всех страниц без ошибок в консоли. Сейчас используется Webpack 4, который собирается медленно (по 3 минуты). Нужно заменить старые плагины для SVG, если есть аналоги — заменить, если нет — оставить. Ограничения: не изменять поведение дев-сервера: он должен запускаться и отображать все страницы без ошибок в консоли. Готово, когда: Считается, что задача выполнена, когда дев-сервер запускается и все страницы открываются без ошибок в консоли.",
+    "rewriteSeconds" : 9.060212583,
+    "tokensPerSecond" : 21.30557703402429,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 496,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.55803925,
+    "id" : "chaos-en-user-service",
+    "keptFacts" : 9,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "not sure|might|possibly|may"
+    ],
+    "mode" : "codex",
+    "output" : "Goal: Clean up the user service to have only one way to fetch a user, and fix the flaky tests (especially the timezone one), without changing the public API.\n- Reduce the number of user fetch methods to one.\n- Improve the flaky timezone test.\n\nContext:\n- The service currently has three different ways to fetch a user.\n- The timezone test is flaky and fails around midnight.\n\nConstraints:\n- The mobile app depends on the public API and it must not be changed.\n- Keep the code in Go. No rewriting.",
+    "rewriteSeconds" : 7.173531083,
+    "tokensPerSecond" : 19.541413025942365,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 390,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.687844375,
+    "id" : "chaos-ru-mixed-terms",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "регистрац"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Добавить авторизацию через JWT-токены на сервере FastAPI.\n\nКонтекст:\n- Требуется поддержка логина и рефреш-токена.\n- Время жизни токена — 15 минут, рефреш-токена — 7 дней.\n- Пароли хранятся в Postgres в виде хэша через bcrypt.\n\nТребования:\n1. Реализовать логин с генерацией JWT-токена на 15 минут.\n2. Реализовать рефреш-токен на 7 дней.\n3. Хранить пароли в Postgres с использованием bcrypt.",
+    "rewriteSeconds" : 14.876912541,
+    "tokensPerSecond" : 19.11520091454234,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

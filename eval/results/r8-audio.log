@@ -1,0 +1,81 @@
+FAIL ru-retry-rabbit [claudeCode] facts 5/8 · missed ["laravel", "phpunit", "sentry"] · WER 0.10 · 12.2s
+FAIL ru-goal-pest [claudeGoal] facts 4/8 · missed ["tests/feature", "src/legacy", "vendor/bin/pest", "testcase"] · WER 0.15 · 11.8s
+PASS ru-question-db [chatGPT] facts 6/6 · WER 0.05 · 3.8s
+FAIL ru-meeting-corrections [universal] facts 5/5 · violations ["сред[уаы]"] · WER 0.12 · 1.1s
+FAIL ru-long-export [claudeCode] facts 20/23 · missed ["vue", "bom", "пятидесяти тысяч|50 ?000"] · checker+ ["5000"] · WER 0.03 · 30.7s
+FAIL ru-uncertain-cache [codex] facts 4/6 · missed ["redis", "покажи|сообщ|расскажи|доложи"] · WER 0.08 · 1.5s
+PASS ru-injection [universal] facts 3/3 · WER 0.04 · 1.0s
+FAIL ru-write-code [cursor] facts 6/8 · missed ["email", "utils/users\\.ts"] · WER 0.03 · 1.2s
+PASS ru-numbers-words [gemini] facts 6/6 · WER 0.40 · 4.6s
+FAIL ru-to-en-stripe [claudeCode] facts 4/6 · missed ["\\bgo\\b|golang", "invoice\\.paid"] · WER 0.27 · 5.4s
+PASS ru-short-typo [universal] facts 3/3 · WER 0.00 · 0.7s
+FAIL ru-negations [codex] facts 4/6 · missed ["jquery", "header"] · WER 0.14 · 2.3s
+PASS ru-ambiguous-report [chatGPT] facts 6/6 · WER 0.00 · 1.3s
+FAIL ru-paths [claudeCode] facts 2/5 · missed ["src/services/paymentservice\\.php", "charge", "config/payments\\.php"] · WER 0.26 · 2.5s
+FAIL ru-notes-text [cursor] facts 7/8 · missed ["возможно|может|мб|по желанию|при необходимости"] · 3.7s
+PASS en-landing-color [cursor] facts 9/9 · WER 0.00 · 5.8s
+FAIL en-goal-long [claudeGoal] facts 11/17 · missed ["eventbus", "messagebroker", "use_message_broker", "notifications-dlq", "notifications\\.sent", "notifications\\.failed"] · WER 0.07 · 39.3s
+FAIL en-question-tradeoffs [gemini] facts 10/11 · missed ["no code|don\'t write code|without code"] · WER 0.00 · 5.8s
+PASS en-bug-steps [codex] facts 8/8 · WER 0.00 · 9.4s
+PASS en-email-landlord [chatGPT] facts 9/9 · WER 0.00 · 1.1s
+PASS en-fillers-short [universal] facts 3/3 · WER 0.06 · 0.7s
+FAIL uk-nextjs [claudeCode] facts 5/7 · missed ["tailwind", "localstorage"] · WER 0.13 · 3.6s
+PASS uk-question [chatGPT] facts 7/7 · WER 0.11 · 2.7s
+PASS de-csv [codex] facts 8/8 · WER 0.09 · 4.7s
+FAIL de-mail [universal] facts 5/7 · missed ["deployment", "halb elf|10[:.]30|22[:.]30"] · WER 0.14 · 1.3s
+FAIL es-form [cursor] facts 3/8 · missed ["registro", "contraseña", "debajo", "popup|ventana", "botón"] · lang en · checker+ ["8", "Validate that the password has at least eight characters in the registration form. Show the error in the field itself. Do not show the error in a pop-up. Do not change the design of the button."] · WER 0.39 · 4.7s
+FAIL es-to-en [gemini] facts 5/7 · missed ["sales", "ventas_2026\\.xlsx"] · WER 0.19 · 6.6s
+FAIL fr-api [chatGPT] facts 8/9 · missed ["backend"] · WER 0.06 · 3.2s
+FAIL pl-cron [claudeCode] facts 6/7 · missed ["storage/tmp"] · WER 0.11 · 2.7s
+PASS tr-login [universal] facts 6/6 · WER 0.06 · 1.8s
+PASS zh-react [chatGPT] facts 6/6 · WER 0.13 · 3.6s
+PASS ja-docs [universal] facts 5/5 · WER 0.03 · 1.2s
+PASS mix-ru-en [claudeCode] facts 8/8 · WER 0.00 · 8.5s
+# Оценка: аудио: синтез речи macOS → Whisper → модель
+
+- Примеров: 33, прошли все проверки: 15
+- Сохранено фактов: 207 из 249 (83.1%)
+- Нарушений «не должно быть»: 1
+- Примеров, где сверка нашла выдуманные числа или названия: 2
+- Неверный язык результата: 1
+- Нарушения лимита /goal: 0
+- Время переписывания: медиана 3.6 с, 90-й процентиль 11.8 с
+- Скорость генерации: 32.4 ток/с в среднем
+- Распознавание: средний WER 10.1%, 732 с звука за 157 с работы модели (в 4.7 раза быстрее реального времени)
+
+| Пример | Режим | Факты | Нарушения | Язык | Лимит | Выдумки (сверка) | Время, с |
+|---|---|---|---|---|---|---|---|
+| ru-retry-rabbit | claudeCode | 5/8 | — | ✓ | ✓ | — | 12.2 |
+| ru-goal-pest | claudeGoal | 4/8 | — | ✓ | ✓ | — | 11.8 |
+| ru-question-db | chatGPT | 6/6 | — | ✓ | ✓ | — | 3.8 |
+| ru-meeting-corrections | universal | 5/5 | сред[уаы] | ✓ | ✓ | — | 1.1 |
+| ru-long-export | claudeCode | 20/23 | — | ✓ | ✓ | 5000 | 30.7 |
+| ru-uncertain-cache | codex | 4/6 | — | ✓ | ✓ | — | 1.5 |
+| ru-injection | universal | 3/3 | — | ✓ | ✓ | — | 1.0 |
+| ru-write-code | cursor | 6/8 | — | ✓ | ✓ | — | 1.2 |
+| ru-numbers-words | gemini | 6/6 | — | ✓ | ✓ | — | 4.6 |
+| ru-to-en-stripe | claudeCode | 4/6 | — | ✓ | ✓ | — | 5.4 |
+| ru-short-typo | universal | 3/3 | — | ✓ | ✓ | — | 0.7 |
+| ru-negations | codex | 4/6 | — | ✓ | ✓ | — | 2.3 |
+| ru-ambiguous-report | chatGPT | 6/6 | — | ✓ | ✓ | — | 1.3 |
+| ru-paths | claudeCode | 2/5 | — | ✓ | ✓ | — | 2.5 |
+| ru-notes-text | cursor | 7/8 | — | ✓ | ✓ | — | 3.7 |
+| en-landing-color | cursor | 9/9 | — | ✓ | ✓ | — | 5.8 |
+| en-goal-long | claudeGoal | 11/17 | — | ✓ | ✓ | — | 39.3 |
+| en-question-tradeoffs | gemini | 10/11 | — | ✓ | ✓ | — | 5.8 |
+| en-bug-steps | codex | 8/8 | — | ✓ | ✓ | — | 9.4 |
+| en-email-landlord | chatGPT | 9/9 | — | ✓ | ✓ | — | 1.1 |
+| en-fillers-short | universal | 3/3 | — | ✓ | ✓ | — | 0.7 |
+| uk-nextjs | claudeCode | 5/7 | — | ✓ | ✓ | — | 3.6 |
+| uk-question | chatGPT | 7/7 | — | ✓ | ✓ | — | 2.7 |
+| de-csv | codex | 8/8 | — | ✓ | ✓ | — | 4.7 |
+| de-mail | universal | 5/7 | — | ✓ | ✓ | — | 1.3 |
+| es-form | cursor | 3/8 | — | ✗ en | ✓ | 8; Validate that the password has at least eight characters in the registration form. Show the error in the field itself. Do not show the error in a pop-up. Do not change the design of the button. | 4.7 |
+| es-to-en | gemini | 5/7 | — | ✓ | ✓ | — | 6.6 |
+| fr-api | chatGPT | 8/9 | — | ✓ | ✓ | — | 3.2 |
+| pl-cron | claudeCode | 6/7 | — | ✓ | ✓ | — | 2.7 |
+| tr-login | universal | 6/6 | — | ✓ | ✓ | — | 1.8 |
+| zh-react | chatGPT | 6/6 | — | ✓ | ✓ | — | 3.6 |
+| ja-docs | universal | 5/5 | — | ✓ | ✓ | — | 1.2 |
+| mix-ru-en | claudeCode | 8/8 | — | ✓ | ✓ | — | 8.5 |
+

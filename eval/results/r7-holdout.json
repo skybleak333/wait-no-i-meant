@@ -1,0 +1,268 @@
+[
+  {
+    "attempts" : 1,
+    "characters" : 168,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 3.747804375,
+    "id" : "h-ru-deploy",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "останов",
+      "slack"
+    ],
+    "mode" : "codex",
+    "output" : "Добавить стадию в GitLab CI, которая перед деплоем запускает миграции на копии базы, и если миграции падают, останавливать деплой. Вывести уведомление в канал releases.",
+    "rewriteSeconds" : 6.217820791,
+    "tokensPerSecond" : 24.448293692462467,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 153,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.3549695,
+    "id" : "h-ru-goal-coverage",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Поднять покрытие тестами модуля billing до 80 процентов. Не трогать модуль auth. Остановиться, если для этого придётся менять публичные интерфейсы.",
+    "rewriteSeconds" : 1.01355775,
+    "tokensPerSecond" : 77.67316066071898,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 143,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.357858,
+    "id" : "h-ru-question",
+    "keptFacts" : 5,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "легаси|legacy"
+    ],
+    "mode" : "chatGPT",
+    "output" : "Понять, стоит ли переходить с Webpack на Vite в проекте с 300 страницами и большим количеством старых кодов. Что может сломаться? Код не нужен.",
+    "rewriteSeconds" : 1.580469458,
+    "tokensPerSecond" : 40.56825360291628,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 121,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.357516666,
+    "id" : "h-ru-mobile",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "Сделать аватар на экране профиля в мобильном приложении на Flutter круглым размером 72 точки. При тапе открывать галерею.",
+    "rewriteSeconds" : 2.141064291,
+    "tokensPerSecond" : 24.194818932727152,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 117,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "1"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.362612791,
+    "id" : "h-en-ci",
+    "keptFacts" : 5,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "last week",
+      "don't optimi|do not optimi|no optimi"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Find out what changed in the nightly job that rebuilt the search index, causing it to take 4 hours instead of 1 hour.",
+    "rewriteSeconds" : 2.211602708,
+    "tokensPerSecond" : 22.815171931988758,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 134,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.252719916,
+    "id" : "h-en-copy",
+    "keptFacts" : 7,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Rewrite the onboarding welcome text to be friendlier. Max 2 sentences. Mention the free trial is 14 days. Don't use exclamation marks.",
+    "rewriteSeconds" : 0.97738,
+    "tokensPerSecond" : 49.601628067152106,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 143,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 0.462955208,
+    "id" : "h-de-api",
+    "keptFacts" : 5,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Ein neuer Endpunkt GET /api/v2/orders erstellen mit Paginierung, 50 Einträge pro Seite. Authentifizierung über den bestehenden JWT-Mechanismus.",
+    "rewriteSeconds" : 1.40950875,
+    "tokensPerSecond" : 48.37014121931452,
+    "totalFacts" : 5,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 154,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 0.46781175,
+    "id" : "h-uk-bot",
+    "keptFacts" : 6,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Створити Telegram бота, який щоранку о 9 годині надсилає курс долара. Бот повинен відправляти курс долара щоранку о 9 годинах. Не використовуй платні API.",
+    "rewriteSeconds" : 2.811456417,
+    "tokensPerSecond" : 33.945366865626625,
+    "totalFacts" : 6,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

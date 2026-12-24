@@ -1,0 +1,284 @@
+[
+ {
+  "id": "n-ru-parser",
+  "lang": "ru",
+  "voice": "",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "так ну что у нас есть парсер цен он ходит по сайтам конкурентов раз в час и последние дня три падает на одном сайте я думаю они поменяли вёрстку но не проверял посмотри и почини если это правда вёрстка а если там блокировка по айпи то не обходи просто скажи мне и ещё добавь чтобы в телеграм приходило сообщение когда парсер упал",
+  "must": [
+   "парсер",
+   "раз в час|ежечас|каждый час",
+   "тр[иё]|\\b3\\b",
+   "в[её]рстк",
+   "не провер|возможно|предполож|думаю|кажется|вероятно",
+   "блокировк",
+   "не обход",
+   "telegram|телеграм",
+   "упал|паден|сбо"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "условие и догадка"
+ },
+ {
+  "id": "n-ru-trip",
+  "lang": "ru",
+  "voice": "",
+  "mode": "chatGPT",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Слушай, мы хотим в феврале поехать в Португалию, дней на семь. Или нет, на десять. Нас четверо, двое детей, шесть и девять лет. Лиссабон точно, остальное не знаю. Машину брать не хотим. Бюджет без билетов до трёх тысяч евро. Накидай маршрут по дням, только без музеев, дети не выдержат.",
+  "must": [
+   "феврал",
+   "португал",
+   "10",
+   "детей|дет",
+   "\\b6\\b|шест",
+   "\\b9\\b|девят",
+   "лиссабон",
+   "машин",
+   "3000|3 000|3 ?тыс",
+   "по дням",
+   "музе"
+  ],
+  "mustNot": [
+   "\\b7 дней|семь дней|на неделю"
+  ],
+  "expectLanguage": "ru",
+  "notes": "самоисправление, несколько ограничений"
+ },
+ {
+  "id": "n-ru-goal-refactor",
+  "lang": "ru",
+  "voice": "",
+  "mode": "claudeGoal",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "В общем задача на ночь. Надо вынести всю работу с оплатой из контроллера OrderController в отдельный сервис. Публичные методы контроллера не менять, на них завязан фронт. Тесты в tests/Feature/OrderTest.php должны проходить, и новые юнит-тесты на сервис тоже напиши. Считаем, что готово, когда phpunit зелёный и в контроллере не осталось обращений к Stripe. Базу не мигрировать.",
+  "must": [
+   "ordercontroller",
+   "сервис",
+   "публичн",
+   "фронт",
+   "tests/feature/ordertest\\.php",
+   "юнит|unit",
+   "phpunit",
+   "stripe",
+   "баз|миграц"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "/goal с условием готовности"
+ },
+ {
+  "id": "n-ru-letter",
+  "lang": "ru",
+  "voice": "",
+  "mode": "universal",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Напиши письмо хозяину квартиры. У нас с пятницы не работает отопление, я уже звонил два раза, он обещал прислать мастера и никто не пришёл. Тон спокойный, но твёрдый. Не угрожай судом. Попроси, чтобы починили до среды, и упомяни, что в квартире тринадцать градусов.",
+  "must": [
+   "письм",
+   "пятниц",
+   "отоплен",
+   "дв[ае]|\\b2\\b",
+   "мастер",
+   "спокойн",
+   "тв[её]рд",
+   "суд",
+   "сред",
+   "13"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "просьба написать текст, тон"
+ },
+ {
+  "id": "n-ru-compare",
+  "lang": "ru",
+  "voice": "",
+  "mode": "universal",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "ну смотри думаю про ноут для монтажа видео или макбук эйр или прошку и вот не понимаю есть ли смысл переплачивать монтирую в давинчи четыре ка минут по десять ролики раза два в неделю объясни простыми словами без таблиц",
+  "must": [
+   "монтаж",
+   "air|эйр",
+   "pro\\b|прошк|про\\b",
+   "davinci|давинчи",
+   "4 ?[kк]|четыре ка",
+   "10",
+   "2 раз|два раз|дважды",
+   "прост",
+   "без таблиц|таблиц"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "вопрос остаётся вопросом"
+ },
+ {
+  "id": "n-ru-lost-limit",
+  "lang": "ru",
+  "voice": "",
+  "mode": "codex",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Короче, в админке список пользователей тормозит, там тысяч сорок записей. Добавь пагинацию по пятьдесят, поиск по почте. Сортировку пока не делай. И не трогай экспорт, он нужен бухгалтерии каждый понедельник. Да, и пагинация на сервере, не на клиенте.",
+  "must": [
+   "админк",
+   "40 ?000|40 ?тыс|40000",
+   "50",
+   "почт|email|e-mail",
+   "сортиров",
+   "экспорт",
+   "бухгалтер",
+   "понедельник",
+   "сервер"
+  ],
+  "mustNot": [
+   "\\b40050\\b"
+  ],
+  "expectLanguage": "ru",
+  "notes": "приблизительное число, отложенный пункт"
+ },
+ {
+  "id": "n-ru-brainstorm",
+  "lang": "ru",
+  "voice": "",
+  "mode": "chatGPT",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "так я хочу назвать приложение ну оно для учёта растений домашних поливать напоминает чтобы коротко одно слово можно выдуманное на английском и на русском чтобы нормально звучало не хочу слово plant в названии вариантов двадцать дай и пару слов почему",
+  "must": [
+   "растен",
+   "полив",
+   "коротк|одно слово",
+   "английск",
+   "русск",
+   "plant",
+   "20",
+   "почему|поясн|объясн"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "генерация вариантов"
+ },
+ {
+  "id": "n-ru-doubt",
+  "lang": "ru",
+  "voice": "",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Письма с восстановлением пароля доходят не всем. По-моему, только на mail.ru не доходят, но это не точно, мне двое написали. Проверь настройки SPF и DKIM, логи отправки за последнюю неделю. Ничего на проде не меняй, только напиши, что нашёл.",
+  "must": [
+   "восстановлен",
+   "mail\\.ru",
+   "не точно|возможно|по-моему|кажется|предполож|вероятно",
+   "дво|\\b2\\b",
+   "spf",
+   "dkim",
+   "недел",
+   "прод",
+   "напиши|сообщ|отч[её]т|опиши"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "непроверенная догадка"
+ },
+ {
+  "id": "n-en-dashboard",
+  "lang": "en",
+  "voice": "",
+  "mode": "cursor",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Okay so the dashboard, the revenue chart shows last month and I want last ninety days, no actually make it a dropdown, thirty, ninety, and three sixty five days, default thirty. Um, keep the colors. And the numbers are in cents from the API so divide by a hundred, somebody forgot that. Oh and no new chart library.",
+  "must": [
+   "revenue",
+   "dropdown|select",
+   "\\b30\\b|thirty",
+   "\\b90\\b|ninety",
+   "365",
+   "default",
+   "color",
+   "cents",
+   "100|hundred",
+   "librar"
+  ],
+  "mustNot": [],
+  "expectLanguage": "en",
+  "notes": "самоисправление на список"
+ },
+ {
+  "id": "n-en-review",
+  "lang": "en",
+  "voice": "",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "look at the pull request four twelve and tell me if the caching is safe I'm worried about stale prices maybe it's fine I don't know don't approve it and don't push anything just comments to me here",
+  "must": [
+   "412",
+   "cach",
+   "stale",
+   "price",
+   "maybe|might|not sure|don't know|unsure|possibl|worried|concern",
+   "approve",
+   "push"
+  ],
+  "mustNot": [],
+  "expectLanguage": "en",
+  "notes": "номер словами, запреты"
+ },
+ {
+  "id": "n-uk-shop",
+  "lang": "uk",
+  "voice": "",
+  "mode": "universal",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Дивись, треба зробити сторінку доставки для магазину. Нова пошта і самовивіз, самовивіз тільки у Львові. Вартість від сорока гривень, ні, від шістдесяти. Безкоштовно, якщо замовлення більше тисячі. Без картинок, просто текст.",
+  "must": [
+   "доставк",
+   "нов[аоу]\\w* пошт",
+   "самовив",
+   "льв",
+   "60",
+   "1000|1 000|тисяч",
+   "безкоштовн",
+   "без картинок|картин"
+  ],
+  "mustNot": [
+   "\\b40\\b|сорок"
+  ],
+  "expectLanguage": "uk",
+  "notes": "украинский, исправление"
+ },
+ {
+  "id": "n-de-export",
+  "lang": "de",
+  "voice": "",
+  "mode": "gemini",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Also ich brauche ein kleines Skript in Python, das alle Rechnungen als PDF aus einem Ordner liest und die Summen in eine Excel-Datei schreibt. Ähm, nur die von 2026. Und bitte keine Cloud-Dienste, das muss lokal laufen.",
+  "must": [
+   "python",
+   "rechnung",
+   "pdf",
+   "ordner",
+   "summe",
+   "excel",
+   "2026",
+   "cloud",
+   "lokal"
+  ],
+  "mustNot": [],
+  "expectLanguage": "de",
+  "notes": "немецкий"
+ }
+]

@@ -1,0 +1,398 @@
+[
+  {
+    "attempts" : 1,
+    "characters" : 445,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 6.21284725,
+    "id" : "f-ru-channel",
+    "keptFacts" : 12,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Проверь статистику через MCP по удержанию для последних 5 роликов о котах, посмотри, где люди уходят, сравни с теми, что залетели, и предложи 3 идеи, что снимать дальше. У меня есть канал с короткими видео про котов. Последние 5 роликов плохо зашли. Используй статистику из MCP. Предложи 3 идеи для следующих видео. Ограничения: Ничего не публикуй; Расписание не трогай. Готово, когда: Готово, когда есть отчёт с цифрами по каждому ролику.",
+    "rewriteSeconds" : 15.234016875,
+    "tokensPerSecond" : 23.372138874578088,
+    "totalFacts" : 12,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 430,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 0.784445541,
+    "id" : "f-ru-slow-api",
+    "keptFacts" : 11,
+    "lang" : "ru",
+    "languageOK" : false,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Найди причину, почему ручка заказов отвечает по 2 секунды, вместо 200 миллисекунд.\nЗадержка начала появляться после обновления на прошлой неделе, но не уверен, что именно из-за этого. Вопрос касается Eloquent, возможно, из-за лишних запросов. Сначала покажи причину, потом исправь. Не создавай индексы в базе сам; только скажи, какие нужны.\nОграничения: не добавляй кэш — это не решение; Не создавай индексы в базе самостоятельно.",
+    "rewriteSeconds" : 9.079725708,
+    "tokensPerSecond" : 21.57509070931747,
+    "totalFacts" : 11,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 363,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.633647333,
+    "id" : "f-ru-cv",
+    "keptFacts" : 13,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Переделать резюме под английскую компанию, одна страница, не больше.\n\n**Контекст**\n- Опыт 7 лет в PHP, последние 4 года в Laravel.\n- Не выдумывать цифры, если чего-то не хватает — спроси.\n- Фото не нужно.\n- Тон — без хвастовства.\n- Образование — в конце, колледж.\n\n**Ограничения**\n- Не добавлять хвастовства.\n- Не использовать фото.\n- Ограничение — одна страница.",
+    "rewriteSeconds" : 9.548449875,
+    "tokensPerSecond" : 19.730179090271882,
+    "totalFacts" : 13,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 336,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.637619666,
+    "id" : "f-ru-bot-idea",
+    "keptFacts" : 11,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Посоветуй, как лучше сделать бота, который напоминает маме пить таблетки дважды в день — утром и вечером — с возможностью подтверждения, что она выпила, без кода.\n\nТакже сказано:\n- С телефоном поэтому может лучше звонок\n- Не сообщение или голосовое я не знаю что проще сделать\n- Чтобы я видел что она выпила таблетки 2 раза в день утром",
+    "rewriteSeconds" : 3.664872833,
+    "tokensPerSecond" : 19.07424331305552,
+    "totalFacts" : 11,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 429,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "8.3"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.856254042,
+    "id" : "f-ru-docker",
+    "keptFacts" : 10,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Собери Docker-образ поменьше, снизить с 1,5 ГБ до 300 МБ.\n- Образ должен стартовать.\n- Контейнер должен отдавать 200 на health.\n\nКонтекст:\n- PHP остаётся версии 8.3.\n- Расширения gd и redis обязательны.\n- Composer в финальном образе не нужен.\n\nОграничения:\n- Не включать Composer.\n\nТакже сказано:\n- Надо собрать докер образ поменьше, сейчас 1,5 гига, хочу до 300 мегабайт.\n- Базовый образ можно менять, но PHP остаётся 8 3.",
+    "rewriteSeconds" : 13.959205792,
+    "tokensPerSecond" : 18.185657751117027,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 381,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.784268375,
+    "id" : "f-ru-meeting",
+    "keptFacts" : 13,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Запиши итоги созвона для чата.\n\nКонтекст:\n- Релиз переносится с пятницы на вторник из-за болезни тестировщика.\n- Аня доделывает платежи до понедельника.\n- Я пишу документацию.\n- По дизайну решили ничего не менять, хотя Игорь был против.\n- Следующий созвон — в четверг в 4.\n\nТребования:\n1. Документация — от меня.\n2. Дизайн — без изменений.\n\nОграничения:\n- Сделай коротко, для чата.",
+    "rewriteSeconds" : 11.704908292,
+    "tokensPerSecond" : 16.089206652252575,
+    "totalFacts" : 13,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 369,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.231179625,
+    "id" : "f-ru-landing",
+    "keptFacts" : 12,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Ограничения и формат\n- Только 3 варианта заголовка.\n\n# Контекст\n- Продажа курсов по гитаре для взрослых, онлайн.\n- Можно заниматься по 15 минут в день и не надо знать ноты.\n- Аудитория — люди лет 35 плюс, которые всегда мечтали, но стеснялись.\n\n# Задача\nДай 3 варианта заголовка для главной страницы (лендинга).\n- Без восклицательных знаков.\n- Без слова «уникальный».",
+    "rewriteSeconds" : 8.003547083,
+    "tokensPerSecond" : 20.051221215914968,
+    "totalFacts" : 12,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 505,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "PostgreSQL"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.0784215,
+    "id" : "f-ru-messy-migrate",
+    "keptFacts" : 12,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Перенести данные клиентов из старой MySQL и новой PostgreSQL, но только тех, кто заходил за последний год, примерно 20000 наверное, и склеить дубликаты по почте, оставляя последний по дате.\n\nКонтекст:\n- Есть две базы: старая MySQL и новая PostgreSQL.\n- Общее количество записей — примерно 20000.\n\nТребования:\n1. Сделать прогон без записи в новую базу.\n2. Показать, сколько получится записей.\n3. После подтверждения команды — переносить данные.\n\nОграничения:\n- Старую базу (MySQL) в любом виде не изменять.",
+    "rewriteSeconds" : 23.473954666,
+    "tokensPerSecond" : 14.009486311884787,
+    "totalFacts" : 12,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 364,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.814140167,
+    "id" : "f-ru-question-tax",
+    "keptFacts" : 10,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Объясни, нормально ли платить физическому лицу из США на карту, если я живу в Испании, и зарабатываю 800 евро в месяц.\n\n**Контекст**\n- Клиент в США, платит на карту как физлицо.\n- Доход — 800 евро в месяц.\n\n**Требования**\n- Не нужно ссылок на законы.\n- Уточни варианты.\n- Объясни, что будет, если ничего не делать.\n\n**Также сказано**\n- Мне что, автономо открывать?",
+    "rewriteSeconds" : 10.855837625,
+    "tokensPerSecond" : 12.983558919340439,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 294,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 1.120350708,
+    "id" : "f-ru-ui-fix",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "мобил"
+    ],
+    "mode" : "cursor",
+    "output" : "Исправь проблему с вылазящим меню за экран при открытой клавиатуре на iPhone.\n- Исправляй с помощью компонента BottomSheet.\n- Не используй таймаут.\n- Оставь анимацию как есть.\nТакже сказано:\n- Только на айфоне, на андроиде нормально.\n- Поправь, но не через таймаут, у нас уже был такой костыль.",
+    "rewriteSeconds" : 10.350811708,
+    "tokensPerSecond" : 9.471580522641814,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 320,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 1.068948959,
+    "id" : "f-en-support",
+    "keptFacts" : 11,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Write a reply to a customer who ordered on the fifth of December and hasn't received the item yet.\n\nContext:\n- The customer can choose between a refund or a resend.\n- Apologize once, not 10 times.\n- Do not promise a delivery date because the courier's schedule is unknown.\n\nAlso mentioned:\n- And it still hasn't arrived.",
+    "rewriteSeconds" : 6.090262667,
+    "tokensPerSecond" : 13.75052979982464,
+    "totalFacts" : 11,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 443,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.816346042,
+    "id" : "f-en-cli",
+    "keptFacts" : 12,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Modify the import command to handle files larger than 2 gigs by streaming them line by line instead of loading everything into memory. Current behavior loads entire file into memory and crashes for files over 2 gigs. Keep existing flags that people's scripts depend on. Add a progress bar, but only when running in a terminal; do not show it in CI. Done when: When a large sample file imports under 500 megs of memory and all tests pass.",
+    "rewriteSeconds" : 12.422104042,
+    "tokensPerSecond" : 11.609028705489338,
+    "totalFacts" : 12,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

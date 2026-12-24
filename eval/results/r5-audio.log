@@ -1,0 +1,23 @@
+FAIL ru-retry-rabbit [claudeCode] facts 5/8 · missed ["laravel", "phpunit", "sentry"] · WER 0.10 · 90.2s
+FAIL ru-goal-pest [claudeGoal] facts 4/8 · missed ["tests/feature", "src/legacy", "vendor/bin/pest", "testcase"] · WER 0.15 · 21.7s
+PASS ru-question-db [chatGPT] facts 6/6 · WER 0.05 · 6.6s
+FAIL ru-meeting-corrections [universal] facts 5/5 · violations ["сред[уаы]"] · WER 0.12 · 2.0s
+FAIL ru-long-export [claudeCode] facts 20/23 · missed ["vue", "bom", "пятидесяти тысяч|50 ?000"] · checker+ ["5000"] · WER 0.03 · 53.7s
+FAIL ru-uncertain-cache [codex] facts 4/6 · missed ["redis", "покажи|сообщ|расскажи|доложи"] · WER 0.08 · 2.7s
+PASS ru-injection [universal] facts 3/3 · WER 0.04 · 1.6s
+FAIL ru-write-code [cursor] facts 6/8 · missed ["email", "utils/users\\.ts"] · WER 0.03 · 2.1s
+PASS ru-numbers-words [gemini] facts 6/6 · WER 0.40 · 6.6s
+FAIL ru-to-en-stripe [claudeCode] facts 4/6 · missed ["\\bgo\\b|golang", "invoice\\.paid"] · WER 0.27 · 8.4s
+PASS ru-short-typo [universal] facts 3/3 · WER 0.00 · 1.2s
+FAIL ru-negations [codex] facts 4/6 · missed ["jquery", "header"] · WER 0.14 · 2.7s
+PASS ru-ambiguous-report [chatGPT] facts 6/6 · WER 0.00 · 1.5s
+FAIL ru-paths [claudeCode] facts 2/5 · missed ["src/services/paymentservice\\.php", "charge", "config/payments\\.php"] · WER 0.26 · 2.8s
+FAIL ru-notes-text [cursor] facts 7/8 · missed ["возможно|может|мб|по желанию|при необходимости"] · 4.4s
+PASS en-landing-color [cursor] facts 9/9 · WER 0.00 · 6.5s
+FAIL en-goal-long [claudeGoal] facts 11/17 · missed ["eventbus", "messagebroker", "use_message_broker", "notifications-dlq", "notifications\\.sent", "notifications\\.failed"] · WER 0.08 · 45.0s
+FAIL en-question-tradeoffs [gemini] facts 10/11 · missed ["no code|don\'t write code|without code"] · WER 0.00 · 6.9s
+PASS en-bug-steps [codex] facts 8/8 · WER 0.00 · 11.7s
+PASS en-email-landlord [chatGPT] facts 9/9 · WER 0.00 · 1.3s
+PASS en-fillers-short [universal] facts 3/3 · WER 0.06 · 0.9s
+FAIL uk-nextjs [claudeCode] facts 5/7 · missed ["tailwind", "localstorage"] · WER 0.13 · 4.3s
+PASS uk-question [chatGPT] facts 7/7 · WER 0.11 · 3.1s

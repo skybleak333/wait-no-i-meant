@@ -1,0 +1,38 @@
+PASS n-ru-parser [claudeCode] facts 9/9 · 16.5s
+PASS n-ru-trip [chatGPT] facts 11/11 · 4.0s
+PASS n-ru-goal-refactor [claudeGoal] facts 9/9 · 6.6s
+PASS n-ru-letter [universal] facts 10/10 · 6.1s
+FAIL n-ru-compare [universal] facts 7/9 · missed ["2 раз|два раз|дважды", "без таблиц|таблиц"] · checker+ ["Resolve"] · 6.0s
+PASS n-ru-lost-limit [codex] facts 9/9 · 7.7s
+FAIL n-ru-brainstorm [chatGPT] facts 6/8 · missed ["полив", "коротк|одно слово"] · 5.5s
+PASS n-ru-doubt [claudeCode] facts 9/9 · 5.6s
+PASS n-en-dashboard [cursor] facts 10/10 · 6.6s
+PASS n-en-review [claudeCode] facts 7/7 · 3.8s
+PASS n-uk-shop [universal] facts 8/8 · 7.4s
+PASS n-de-export [gemini] facts 9/9 · 7.3s
+# Оценка: новый набор · Qwen3-4B
+
+- Примеров: 12, прошли все проверки: 10
+- Сохранено фактов: 104 из 108 (96.3%)
+- Нарушений «не должно быть»: 0
+- Примеров, где сверка нашла выдуманные числа или названия: 1
+- Неверный язык результата: 0
+- Нарушения лимита /goal: 0
+- Время переписывания: медиана 6.6 с, 90-й процентиль 7.7 с
+- Скорость генерации: 20.9 ток/с в среднем
+
+| Пример | Режим | Факты | Нарушения | Язык | Лимит | Выдумки (сверка) | Время, с |
+|---|---|---|---|---|---|---|---|
+| n-ru-parser | claudeCode | 9/9 | — | ✓ | ✓ | — | 16.5 |
+| n-ru-trip | chatGPT | 11/11 | — | ✓ | ✓ | — | 4.0 |
+| n-ru-goal-refactor | claudeGoal | 9/9 | — | ✓ | ✓ | — | 6.6 |
+| n-ru-letter | universal | 10/10 | — | ✓ | ✓ | — | 6.1 |
+| n-ru-compare | universal | 7/9 | — | ✓ | ✓ | Resolve | 6.0 |
+| n-ru-lost-limit | codex | 9/9 | — | ✓ | ✓ | — | 7.7 |
+| n-ru-brainstorm | chatGPT | 6/8 | — | ✓ | ✓ | — | 5.5 |
+| n-ru-doubt | claudeCode | 9/9 | — | ✓ | ✓ | — | 5.6 |
+| n-en-dashboard | cursor | 10/10 | — | ✓ | ✓ | — | 6.6 |
+| n-en-review | claudeCode | 7/7 | — | ✓ | ✓ | — | 3.8 |
+| n-uk-shop | universal | 8/8 | — | ✓ | ✓ | — | 7.4 |
+| n-de-export | gemini | 9/9 | — | ✓ | ✓ | — | 7.3 |
+

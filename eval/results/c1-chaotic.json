@@ -1,0 +1,200 @@
+[
+  {
+    "attempts" : 2,
+    "characters" : 325,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 5.729872209,
+    "id" : "chaos-ru-telegram-bot",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Понять, где тормозит наш бот в Telegram — может быть в базе, может быть в API Telegram — и сделать нормальные логи, чтобы было понятно, что происходит.\nБот отвечает медленно, иногда до 10 секунд. Нужны нормальные логи, чтобы было видно, что происходит. В конце напиши, что нашел.\nОграничения: Вебхуки не трогай: они работают.",
+    "rewriteSeconds" : 15.57395275,
+    "tokensPerSecond" : 20.367228146666516,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 286,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "МакBook"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.695439333,
+    "id" : "chaos-ru-laptop",
+    "keptFacts" : 7,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "macbook|макбук"
+    ],
+    "mode" : "universal",
+    "output" : "Выбрать ноутбук для работы по бюджету не более 120000 рублей.\n\nКонтекст:\n- Основная работа — на Python, иногда используется Docker.\n- Важно, чтобы батарея держала долго из-за частых поездок.\n- Вес не должен превышать 1,5 кг (хотя это не критично).\n\nОграничения:\n- МакBook не предлагать.",
+    "rewriteSeconds" : 7.219739625,
+    "tokensPerSecond" : 22.40555896855049,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 433,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.710872417,
+    "id" : "chaos-ru-research-shop",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Понять, как получить больше заказов на интернет-магазине в Shopify, продавающем свечи ручной работы.\n\nКонтекст:\n- Магазин на Shopify, продаёт свечи ручной работы.\n\nТребования:\n- Посмотреть, что делают конкуренты — магазины, которые продают аналогичные свечи.\n- Бюджет на рекламу — максимум 150 рублей в месяц.\n\nТакже сказано:\n- То есть какие каналы лучше пинтерест или инстаграм или может реклама в гугле\n- Сколько примерно это стоит",
+    "rewriteSeconds" : 10.221477709,
+    "tokensPerSecond" : 19.11485390182304,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 423,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.706285042,
+    "id" : "chaos-ru-migration",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Перенести проект с Webpack на Vite. Сейчас сборка происходит через Webpack 4, которая очень медленная — занимает 3 минуты. Ускорить сборку. Заменить старые плагины для SVG, если найдётся аналог; если нет — оставить. Работа считается готовой, когда дев-сервер запускается и все страницы открываются без ошибок в консоли. Ограничения: не использовать Webpack 4. Также сказано: Самое главное чтобы дев сервер запускался.",
+    "rewriteSeconds" : 10.736014625,
+    "tokensPerSecond" : 19.95190447282303,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 443,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.566296459,
+    "id" : "chaos-en-user-service",
+    "keptFacts" : 10,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Goal: Clean up the user service to have only one way to fetch a user.\n- Reduce to one method for fetching a user.\n- Fix flaky tests (specifically the timezone test).\n\nContext:\n- Currently there are 3 different ways to fetch a user.\n- The tests are flaky, especially the one with timezone, which fails around midnight not sure.\n\nConstraints:\n- Do not change the public API because the mobile app uses it.\n- Keep the service in Go: no rewriting.",
+    "rewriteSeconds" : 8.084805875,
+    "tokensPerSecond" : 21.156852830796616,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 455,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.70834825,
+    "id" : "chaos-ru-mixed-terms",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "\\bрол"
+    ],
+    "mode" : "claudeCode",
+    "output" : "Добавить авторизацию через JWT-токены на сервере FastAPI.\n\nКонтекст:\n- Требуется поддержка логина и токена рефреша.\n- Время жизни токена — 15 минут, токена рефреша — 7 дней.\n- Пароли хранятся в Postgres, зашифрованные через bcrypt.\n\nТребования:\n1. Реализовать логин с генерацией JWT-токена на 15 минут.\n2. Реализовать токен рефреш на 7 дней.\n3. Хранение паролей в Postgres с использованием bcrypt.\n\nТакже сказано:\n- Еще не надо пока делать регистрацию это",
+    "rewriteSeconds" : 15.520760792,
+    "tokensPerSecond" : 18.850673548726025,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]

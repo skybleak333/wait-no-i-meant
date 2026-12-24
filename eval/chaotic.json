@@ -1,0 +1,147 @@
+[
+  {
+    "id": "chaos-ru-telegram-bot",
+    "lang": "ru",
+    "voice": "Milena",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "короче смотри надо разобраться с нашим ботом в телеграме он сейчас отвечает медленно иногда по десять секунд то есть надо понять где тормозит может база может сам апи телеграма я не уверен и еще хотелось бы чтобы логи нормальные были потому что сейчас вообще непонятно что происходит и да вебхуки не трогай они работают ну и в конце напиши что нашел",
+    "must": [
+      "телеграм|telegram",
+      "медленн|тормоз",
+      "10 секунд|десят",
+      "баз",
+      "api|апи",
+      "не уверен|возможно|может",
+      "лог",
+      "вебхук|webhook",
+      "нашёл|нашел|найден|что наш"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ru",
+    "notes": "без пунктуации, сомнение, запрет, форма ответа"
+  },
+  {
+    "id": "chaos-ru-laptop",
+    "lang": "ru",
+    "voice": "Milena",
+    "mode": "universal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "слушай мне надо выбрать ноутбук для работы бюджет где-то сто двадцать тысяч то есть не больше и вот я программирую в основном на питоне иногда докер запускаю и еще важно чтобы батарея держала долго потому что я много езжу ну и вес наверное не больше полутора килограмм хотя это не критично и да макбук не предлагай",
+    "must": [
+      "120",
+      "python|питон",
+      "docker|докер",
+      "батаре|автоном",
+      "езж|езд",
+      "1[,.]5|полутора",
+      "не критич",
+      "macbook|макбук"
+    ],
+    "mustNot": [
+      "рубл|₽"
+    ],
+    "expectLanguage": "ru",
+    "notes": "без пунктуации, мягкое требование, запрет"
+  },
+  {
+    "id": "chaos-ru-research-shop",
+    "lang": "ru",
+    "voice": "Milena",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "так вот у меня интернет магазин на шопифай продаю свечи ручной работы и я хочу понять как вообще получать больше заказов то есть какие каналы лучше пинтерест или инстаграм или может реклама в гугле и сколько примерно это стоит и еще отдельно посмотри конкурентов ну таких же магазинов свечей что они делают и да бюджет на рекламу маленький тысяч двести рублей в месяц максимум двести хотя нет сто пятьдесят",
+    "must": [
+      "shopify|шопифай",
+      "свеч",
+      "заказ",
+      "pinterest|пинтерест",
+      "instagram|инстаграм",
+      "google|гугл",
+      "стоит|стоимост|цен",
+      "конкурент",
+      "150 ?(000|тыс)"
+    ],
+    "mustNot": [
+      "\\b200( ?000)?\\b|двести"
+    ],
+    "expectLanguage": "ru",
+    "notes": "несколько вопросов подряд, самоисправление суммы"
+  },
+  {
+    "id": "chaos-ru-migration",
+    "lang": "ru",
+    "voice": "Milena",
+    "mode": "claudeGoal",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "значит задача такая надо перенести наш проект с вебпака на вайт ну то есть сборку там сейчас вебпак четыре и он очень медленно собирает минуты по три и я хочу чтобы было быстрее а и еще у нас есть старые плагины для свг их надо как-то заменить если найдется аналог если нет то оставить и самое главное чтобы дев сервер запускался и все страницы открывались без ошибок в консоли вот тогда считаем что готово",
+    "must": [
+      "webpack|вебпак",
+      "vite|вайт",
+      "\\b4\\b|четыр",
+      "3 минут|три минут",
+      "svg|свг",
+      "аналог",
+      "оставь|оставить",
+      "dev.?сервер|dev server|дев",
+      "консол"
+    ],
+    "mustNot": [
+      "не использ\\w* webpack"
+    ],
+    "expectLanguage": "ru",
+    "notes": "/goal, условие готовности, условная замена"
+  },
+  {
+    "id": "chaos-en-user-service",
+    "lang": "en",
+    "voice": "Samantha",
+    "mode": "codex",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "so basically we need to clean up the user service it's like super messy right now there are three different ways to fetch a user and I want just one and also the tests are flaky especially the one with the timezone I think it fails around midnight not sure and don't change the public API because the mobile app uses it oh and keep it in Go no rewriting",
+    "must": [
+      "user service",
+      "three|\\b3\\b",
+      "one",
+      "flaky",
+      "time ?zone",
+      "midnight",
+      "not sure|might|possibly|may|likely|probably|think",
+      "public api",
+      "mobile",
+      "\\bgo\\b"
+    ],
+    "mustNot": [],
+    "expectLanguage": "en",
+    "notes": "без пунктуации, сомнение, запрет и причина"
+  },
+  {
+    "id": "chaos-ru-mixed-terms",
+    "lang": "ru",
+    "voice": "Milena",
+    "mode": "claudeCode",
+    "kind": "speech",
+    "outputLanguage": null,
+    "input": "ну смотри у нас есть сервер на fastapi и я хочу добавить туда авторизацию через jwt токены то есть логин и рефреш и вот время жизни токена пятнадцать минут а рефреш семь дней и пароли храним в постгресе хэш через bcrypt и еще не надо пока делать регистрацию это потом и роли тоже потом",
+    "must": [
+      "fastapi",
+      "jwt",
+      "логин|login",
+      "refresh|рефреш",
+      "15 минут|пятнадцат",
+      "7 дней|семь дн",
+      "postgres|постгрес",
+      "bcrypt",
+      "регистрац",
+      "\\bрол"
+    ],
+    "mustNot": [],
+    "expectLanguage": "ru",
+    "notes": "термины латиницей и кириллицей, два отложенных пункта"
+  }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "id": "h-ru-deploy",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "codex",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Значит так. Деплой у нас через GitLab CI. Нужно добавить стадию, которая перед деплоем гоняет миграции на копии базы. Если миграции падают, деплой останавливать. Ну и в Slack уведомление, в канал deploys, хотя нет, в канал releases.",
+  "must": [
+   "gitlab",
+   "стади",
+   "миграц",
+   "коп",
+   "падают|упад|ошибк",
+   "останов|останав",
+   "slack",
+   "releases"
+  ],
+  "mustNot": [
+   "deploys"
+  ],
+  "expectLanguage": "ru",
+  "notes": "отложенный"
+ },
+ {
+  "id": "h-ru-goal-coverage",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "claudeGoal",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Цель: поднять покрытие тестами модуля billing до восьмидесяти процентов. Не трогать модуль auth. Остановиться, если для этого придётся менять публичные интерфейсы.",
+  "must": [
+   "^/goal ",
+   "billing",
+   "80|восьмидесят",
+   "auth",
+   "интерфейс"
+  ],
+  "mustNot": [],
+  "expectLanguage": "ru",
+  "notes": "отложенный"
+ },
+ {
+  "id": "h-ru-question",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "chatGPT",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Я хочу понять, стоит ли переходить с Webpack на Vite в проекте, где триста страниц и куча легаси. Что может сломаться? Код не нужен.",
+  "must": [
+   "webpack",
+   "vite",
+   "триста|300",
+   "легаси|legacy",
+   "слома",
+   "код не нужен|без кода|не пиши код|код не"
+  ],
+  "mustNot": [
+   "```"
+  ],
+  "expectLanguage": "ru",
+  "notes": "отложенный"
+ },
+ {
+  "id": "h-ru-mobile",
+  "lang": "ru",
+  "voice": "Milena",
+  "mode": "cursor",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "В мобильном приложении на Flutter экран профиля, аватар надо сделать круглым, размер, эм, шестьдесят четыре точки, нет, семьдесят два. И по тапу открывать галерею.",
+  "must": [
+   "flutter",
+   "профил",
+   "аватар",
+   "кругл",
+   "72|семьдесят два",
+   "галере"
+  ],
+  "mustNot": [
+   "64|шестьдесят четыре"
+  ],
+  "expectLanguage": "ru",
+  "notes": "отложенный"
+ },
+ {
+  "id": "h-en-ci",
+  "lang": "en",
+  "voice": "Samantha",
+  "mode": "claudeCode",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "So the nightly job, the one that rebuilds the search index, it takes like four hours now. Before it was one hour. Something changed last week. Don't optimize anything yet, I just want to know what changed.",
+  "must": [
+   "nightly",
+   "search index",
+   "four|\\b4\\b",
+   "one hour|\\b1 hour",
+   "last week",
+   "don't optimi|do not optimi|no optimi",
+   "what (has )?(changed|caused)"
+  ],
+  "mustNot": [],
+  "expectLanguage": "en",
+  "notes": "отложенный"
+ },
+ {
+  "id": "h-en-copy",
+  "lang": "en",
+  "voice": "Samantha",
+  "mode": "chatGPT",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Rewrite the onboarding welcome text so it's friendlier. Max two sentences. Mention the free trial is fourteen days. Don't use exclamation marks.",
+  "must": [
+   "onboarding",
+   "welcome",
+   "friendl",
+   "two sentences|2 sentences",
+   "fourteen|\\b14\\b",
+   "trial",
+   "exclamation"
+  ],
+  "mustNot": [],
+  "expectLanguage": "en",
+  "notes": "отложенный"
+ },
+ {
+  "id": "h-de-api",
+  "lang": "de",
+  "voice": "Anna",
+  "mode": "codex",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Bitte einen neuen Endpunkt GET /api/v2/orders bauen, mit Paginierung, fünfzig Einträge pro Seite. Authentifizierung über den bestehenden JWT Mechanismus.",
+  "must": [
+   "/api/v2/orders",
+   "get",
+   "paginierung|seiten",
+   "fünfzig|\\b50\\b",
+   "jwt"
+  ],
+  "mustNot": [],
+  "expectLanguage": "de",
+  "notes": "отложенный"
+ },
+ {
+  "id": "h-uk-bot",
+  "lang": "uk",
+  "voice": "Lesya",
+  "mode": "universal",
+  "kind": "speech",
+  "outputLanguage": null,
+  "input": "Потрібно зробити Telegram бота, який щоранку о дев'ятій надсилає курс долара. Тільки не використовуй платні API.",
+  "must": [
+   "telegram",
+   "бот",
+   "ранк",
+   "дев.?ят|\\b9\\b",
+   "долар",
+   "платн"
+  ],
+  "mustNot": [],
+  "expectLanguage": "uk",
+  "notes": "отложенный"
+ }
+]

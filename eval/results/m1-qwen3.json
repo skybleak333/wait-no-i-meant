@@ -1,0 +1,400 @@
+[
+  {
+    "attempts" : 1,
+    "characters" : 527,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 6.416387375,
+    "id" : "n-ru-parser",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Проверь и, если нужно, исправь парсер цен, если вёрстка изменилась на одном из сайтов, где последние дни около 3 падений.\n\nКонтекст:\n- Парсер идёт по сайтам конкурентов раз в час.\n- На одном из сайтов за последние дни около 3 раз падает.\n- Подозреваю, что изменили вёрстку, но не проверял.\n\nТребования:\n- Добавь уведомление в Telegram, когда парсер упал.\n\nОграничения:\n- Не обходи сайты с блокировкой по айпу.\n\nТакже сказано:\n- В час и последние дня примерно 3 падает на одном сайте я думаю они\n- Почини если это правда вёрстка",
+    "rewriteSeconds" : 16.487781167,
+    "tokensPerSecond" : 18.51748791558748,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 356,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.73948925,
+    "id" : "n-ru-trip",
+    "keptFacts" : 11,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "chatGPT",
+    "output" : "Составить маршрут в Лиссабон в Португалии на 10 дней для четверых человек (два ребёнка 6 и 9 лет), без посещения музеев, с бюджетом до 3000 евро без билетов.\n\n**Также сказано**\n- Мы хотим в феврале поехать в Португалию, дней на 7.\n- Лиссабон точно, остальное не знаю.\n- Машину брать не хотим.\n- Накидай маршрут по дням, только без музеев, дети не выдержат.",
+    "rewriteSeconds" : 4.037559125,
+    "tokensPerSecond" : 20.181350841776375,
+    "totalFacts" : 11,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 434,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.876847625,
+    "id" : "n-ru-goal-refactor",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeGoal",
+    "output" : "/goal Вынести всю работу с оплатой из контроллера OrderController в отдельный сервис. Публичные методы контроллера не должны изменяться, на них завязан фронтенд. Методы контроллера не должны содержать обращений к Stripe. Тесты в файле tests/Feature/OrderTest.php должны проходить. Написать новые юнит-тесты на сервис. Готово, когда phpunit показывает зелёный результат. Ограничения: Базу не мигрировать. Также сказано: Задача на ночь.",
+    "rewriteSeconds" : 6.6135301250000005,
+    "tokensPerSecond" : 25.35664830187935,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 298,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.746359125,
+    "id" : "n-ru-letter",
+    "keptFacts" : 10,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Напиши письмо хозяину квартиры.\n\nКонтекст:\n- Отопление не работает с пятницы.\n- Я уже звонил 2 раза, он обещал прислать мастера, но никто не пришёл.\n- Тон должен быть спокойным, но твёрдым.\n- Попроси, чтобы починили до среды.\n- Упомяни, что в квартире 13 градусов.\n\nОграничения:\n- Не угрожай судом.",
+    "rewriteSeconds" : 6.063951333,
+    "tokensPerSecond" : 26.68633506340276,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 2,
+    "characters" : 326,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+      "Resolve"
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.617131084,
+    "id" : "n-ru-compare",
+    "keptFacts" : 7,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "2 раз|два раз|дважды",
+      "без таблиц|таблиц"
+    ],
+    "mode" : "universal",
+    "output" : "Объясни простыми словами, имеет ли смысл покупать ноутбук для монтажа видео (например, с поддержкой 4K), если планируется работать с 10 роликами по 2 в неделю в DaVinci Resolve.\n\nТакже сказано:\n- Думаю про ноут для монтажа видео или макбук эйр или прошку\n- Не понимаю есть ли смысл переплачивать монтирую в давинчи 4K минут по",
+    "rewriteSeconds" : 6.017211792,
+    "tokensPerSecond" : 19.458391368508664,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 423,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.624543958,
+    "id" : "n-ru-lost-limit",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "codex",
+    "output" : "Цель: Добавить пагинацию по 50 записей в списке пользователей, с возможностью поиска по почте.\n- Пагинация по 50 записей на странице.\n- Сортировка не требуется.\n- Не трогать экспорт — он нужен бухгалтерии каждый понедельник.\n\nКонтекст:\n- В админке список пользователей содержит примерно 40000 записей и тормозит.\n\nОграничения:\n- Пагинация должна быть на сервере, а не на клиенте.\n\nТакже сказано:\n- Сортировку пока не делай.",
+    "rewriteSeconds" : 7.6580087500000005,
+    "tokensPerSecond" : 20.335894558100296,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 214,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.626843417,
+    "id" : "n-ru-brainstorm",
+    "keptFacts" : 6,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+      "полив",
+      "коротк|одно слово"
+    ],
+    "mode" : "chatGPT",
+    "output" : "Найти одно выдуманное слово на английском и русском, которое звучит естественно, для названия приложения для учёта домашних растений, и не содержит слова \"plant\". Варианты: 20 и более. Дать пару слов с объяснением.",
+    "rewriteSeconds" : 5.533995459,
+    "tokensPerSecond" : 17.010985407443844,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 263,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "ru",
+    "firstTokenSeconds" : 0.641416917,
+    "id" : "n-ru-doubt",
+    "keptFacts" : 9,
+    "lang" : "ru",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Проверь настройки SPF и DKIM, логи отправки за последнюю неделю.\nПисьма с восстановлением пароля не доходят до всех адресов. По мнению, только на mail.ru не доходят, но это не точно — двое написали.\nОграничения: Ничего на проде не меняй; Только напиши, что нашёл.",
+    "rewriteSeconds" : 5.5899545,
+    "tokensPerSecond" : 26.646992642785673,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 261,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.851844625,
+    "id" : "n-en-dashboard",
+    "keptFacts" : 10,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "cursor",
+    "output" : "Add a dropdown to the revenue chart dashboard with options: 30, 90, and 365 days, default to 30 days. The chart currently shows last month's data. The numbers come from the API in cents, so divide by 100. Keep existing colors.\nConstraints: no new chart library.",
+    "rewriteSeconds" : 6.5722475,
+    "tokensPerSecond" : 17.203233143713504,
+    "totalFacts" : 10,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 356,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "en",
+    "firstTokenSeconds" : 0.48191675,
+    "id" : "n-en-review",
+    "keptFacts" : 7,
+    "lang" : "en",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "claudeCode",
+    "output" : "Look at the pull request 412 and tell me if the caching is safe.\n\nContext:\n- There is concern about stale prices.\n\nRequirements:\n- Do not approve the pull request.\n- Do not push anything.\n- Only provide comments to me here.\n\nAlso mentioned:\n- And tell me if the caching is safe I'm worried about stale prices maybe\n- It's fine I don't know don't approve it",
+    "rewriteSeconds" : 3.758029708,
+    "tokensPerSecond" : 18.577421559159646,
+    "totalFacts" : 7,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 229,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "uk",
+    "firstTokenSeconds" : 1.166515333,
+    "id" : "n-uk-shop",
+    "keptFacts" : 8,
+    "lang" : "uk",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "universal",
+    "output" : "Створити сторінку доставки для магазину.\n\nКонтекст:\n- Доставка: Нова Пошта та самовивіз, але самовивіз тільки у Львові.\n\nВимоги:\n- Вартість від 60 гривень.\n- Безкоштовно, якщо замовлення більше 1000.\n- Без картинок, тільки текст.",
+    "rewriteSeconds" : 7.36195275,
+    "tokensPerSecond" : 22.099680935856487,
+    "totalFacts" : 8,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  },
+  {
+    "attempts" : 1,
+    "characters" : 385,
+    "checkerFaded" : 0,
+    "checkerInvented" : [
+
+    ],
+    "checkerMissing" : [
+
+    ],
+    "checkerUnsupported" : [
+
+    ],
+    "detectedLanguage" : "de",
+    "firstTokenSeconds" : 0.689025792,
+    "id" : "n-de-export",
+    "keptFacts" : 9,
+    "lang" : "de",
+    "languageOK" : true,
+    "limitOK" : true,
+    "missedFacts" : [
+
+    ],
+    "mode" : "gemini",
+    "output" : "# Einschränkungen und Format\n- Keine Cloud-Dienste.\n\n# Kontext\n- Das Skript muss ausschließlich lokal laufen.\n\n# Aufgabe\nErstelle ein kleines Skript in Python, das alle Rechnungen aus einem Ordner als PDF liest und die Summen in eine Excel-Datei schreibt. Nur die von 2026.\n- Eingabe: Ordner mit PDF-Dateien.\n- Ausgabe: Eine Excel-Datei mit den Summen der Rechnungen aus dem Jahr 2026.",
+    "rewriteSeconds" : 7.32537875,
+    "tokensPerSecond" : 18.78831718194637,
+    "totalFacts" : 9,
+    "viaAudio" : false,
+    "violations" : [
+
+    ]
+  }
+]
